@@ -1,0 +1,86 @@
+{
+  "_nota": "Se genera desde Materiales web/01_Integrantes (Activos y Alumni, una ficha.txt por persona). Solo personas con formulario y solo lo que autorizaron.",
+  "integrantes": [
+    {
+      "nombre": "Rodrigo Viveros",
+      "grupo": "Investigación",
+      "rol": "Investigador postdoctoral",
+      "institucion": "Universidad de La Serena",
+      "linea_de_trabajo": "Ecofisiología de plantas y fotosíntesis.",
+      "foto": "assets/img/equipo/Viveros_Rodrigo.jpg",
+      "enlace": "https://cl.linkedin.com/in/r-viveros-ahumada",
+      "orden": 1
+    },
+    {
+      "nombre": "María José Peralta",
+      "grupo": "Investigación",
+      "rol": "Profesional investigadora",
+      "institucion": "Universidad de La Serena",
+      "linea_de_trabajo": "Ecología de zonas áridas. Docente de la Universidad de La Serena.",
+      "foto": "assets/img/equipo/Peralta_MariaJose.jpg",
+      "enlace": "",
+      "orden": 2
+    },
+    {
+      "nombre": "Nicolás Vergara Varas",
+      "grupo": "Investigación",
+      "rol": "Profesional de proyecto",
+      "institucion": "Universidad de La Serena · Proyecto ANID",
+      "linea_de_trabajo": "Uso de herramientas biotecnológicas para el control fitosanitario en especies agrícolas.",
+      "foto": "assets/img/equipo/Vergara_Nicolas.jpg",
+      "enlace": "",
+      "orden": 3
+    },
+    {
+      "nombre": "Julián Aramburo",
+      "grupo": "Estudiantes",
+      "rol": "Estudiante pasante",
+      "institucion": "Tecnológico de Monterrey, Campus Querétaro",
+      "linea_de_trabajo": "Efecto del foto-priming con distintos espectros lumínicos en lechugas y mandarinos con déficit hídrico.",
+      "foto": "assets/img/equipo/Aramburo_Julian.jpg",
+      "enlace": "https://www.linkedin.com/in/gpejulianaramburogutierrez",
+      "orden": 5
+    },
+    {
+      "nombre": "Vicente Gómez",
+      "grupo": "Estudiantes",
+      "rol": "Tesista de pregrado",
+      "institucion": "Ingeniería Agronómica, Universidad de La Serena",
+      "linea_de_trabajo": "Fotopriming y regulación hídrica.",
+      "foto": "assets/img/equipo/Gomez_Vicente.jpg",
+      "enlace": "https://www.linkedin.com/in/vicente-gomez-74740121b",
+      "orden": 6
+    },
+    {
+      "nombre": "Hugo Acosta",
+      "grupo": "Estudiantes",
+      "rol": "Tesista de pregrado",
+      "institucion": "Universidad de La Serena",
+      "linea_de_trabajo": "Fotopriming y estrés hídrico en lechugas cultivadas en maceta.",
+      "foto": "assets/img/equipo/Acosta_Hugo.jpg",
+      "enlace": "",
+      "orden": 7
+    },
+    {
+      "nombre": "Francisco Oliva",
+      "grupo": "Estudiantes",
+      "rol": "Tesista de pregrado",
+      "institucion": "Universidad de La Serena",
+      "linea_de_trabajo": "Priming lumínico UV-A/B y azul en el crecimiento, la fisiología y la bioquímica de lechugas con déficit hídrico.",
+      "foto": "assets/img/equipo/Oliva_Francisco.jpg",
+      "enlace": "",
+      "orden": 8
+    },
+    {
+      "nombre": "Pablo Carvajal",
+      "grupo": "Estudiantes",
+      "rol": "Tesista",
+      "institucion": "Universidad de La Serena",
+      "linea_de_trabajo": "Crecimiento de tres especies de <i>Aloe</i> bajo tres niveles de sombra en un sistema agrivoltaico en Río Hurtado.",
+      "foto": "assets/img/equipo/Carvajal_Pablo.jpg",
+      "enlace": "https://www.linkedin.com/in/pablo-carvajal-rojas-b17b592a1",
+      "orden": 9
+    }
+  ],
+  "alumni": []
+}

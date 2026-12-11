@@ -1,0 +1,40 @@
+{
+  "_nota": "Solo proyectos en curso en la ULS; sin montos ni socios.",
+  "proyectos": [
+    {
+      "titulo": "Protocolos de foto-bio-priming para mejorar la resistencia de especies hortofrutícolas a la escasez hídrica",
+      "fuente": "ANID, Fondo de Agricultura en Escasez Hídrica (ACEH250025)",
+      "rol": "Director alterno",
+      "periodo": "2026–2027",
+      "linea": "3"
+    },
+    {
+      "titulo": "Metodología de Productividad de Agua en Fruticultura",
+      "fuente": "FRDP Coquimbo (BIP 40075881-0-0)",
+      "rol": "Director",
+      "periodo": "2026–2028",
+      "linea": "eje"
+    },
+    {
+      "titulo": "Variabilidad intra-cultivar de la respuesta a la sequía de vid País de diversas procedencias",
+      "fuente": "DIDULS (PI2553852)",
+      "rol": "Investigador principal",
+      "periodo": "2025–2027",
+      "linea": "3"
+    },
+    {
+      "titulo": "AGRI-Phenocams: fenología de sistemas agrícolas con cámaras",
+      "fuente": "Fondos internos, Facultad de Ciencias ULS",
+      "rol": "Investigador principal",
+      "periodo": "2025–2026",
+      "linea": "eje"
+    },
+    {
+      "titulo": "Sistema agrivoltaico para enfrentar la sequía en Río Hurtado",
+      "fuente": "IEEE Smart Village",
+      "rol": "Coinvestigador",
+      "periodo": "2024–2026",
+      "linea": "1"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "_nota": "La portada muestra las tres noticias más recientes según \"fecha\" (AAAA-MM-DD). \"fecha_texto\" es lo que se lee en la tarjeta.",
+  "noticias": [
+    {
+      "id": "2026-12-congreso-agronomico",
+      "fecha": "2026-12-02",
+      "fecha_texto": "2 al 4 de diciembre de 2026",
+      "tipo": "Congreso",
+      "titulo": "Tres trabajos sobre priming lumínico en el 75° Congreso Agronómico de Chile",
+      "texto": "Rodrigo Viveros presentó el efecto del priming lumínico sobre la fisiología de especies hortofrutícolas y su posible rol protector ante el estrés hídrico. Francisco Oliva y Vicente Gómez presentaron pósteres sobre la respuesta de la lechuga (<i>Lactuca sativa</i>) y del mandarino 'W. Murcott' (<i>Citrus reticulata</i>) a espectros LED. Los tres trabajos son parte del proyecto ANID ACEH250025.",
+      "imagen": "assets/img/noticias/2026-12-congreso-agronomico.jpg",
+      "alt": "Dos integrantes del laboratorio frente a la pantalla del 75° Congreso Agronómico de Chile",
+      "enlaces": []
+    },
+    {
+      "id": "2026-10-uva-pais",
+      "fecha": "2026-10-23",
+      "fecha_texto": "Octubre de 2026",
+      "tipo": "Publicación",
+      "titulo": "Uva País frente a la sequía: no todas las procedencias responden igual",
+      "texto": "Comparamos la regulación estomática de la vid País (<i>Vitis vinifera</i>) de Arica, Huasco y Limarí bajo déficit hídrico (Garrido-Salinas et al., 2026). El estudio, parte del proyecto DIDULS PI2553852, se difundió en la prensa regional y en el medio internacional Vinetur.",
+      "imagen": "assets/img/noticias/2026-10-uva-pais.jpg",
+      "alt": "Plantas de vid en macetas en un ensayo de restricción hídrica",
+      "enlaces": [
+        {
+          "texto": "Leer el artículo en Agriculture",
+          "url": "https://doi.org/10.3390/agriculture16121281"
+        },
+        {
+          "texto": "Nota de prensa",
+          "url": "https://www.mediabanco.com/siglos-de-historia-frente-a-la-sequia-userena-busca-claves-de-adaptacion-en-la-uva-pais/"
+        }
+      ]
+    },
+    {
+      "id": "2026-09-pasantia-boku",
+      "fecha": "2026-09-21",
+      "fecha_texto": "21 de septiembre al 5 de octubre de 2026",
+      "tipo": "Pasantía",
+      "titulo": "Pasantía de investigación en BOKU University, Viena (Austria)",
+      "texto": "Marco Garrido-Salinas realizó una pasantía en BOKU University con apoyo del concurso de estadías y pasantías internacionales de la Oficina de Creación e Innovación de la Secretaría de Investigación de la Universidad de La Serena. Junto al profesor José Carlos Herrera conoció la plataforma de fenotipado DroughtSpotter y presentó nuestras líneas en Viena y en el campus de Tulln.",
+      "imagen": "assets/img/noticias/2026-09-pasantia-boku.jpg",
+      "alt": "Charla en una sala de conferencias con una diapositiva sobre frutales y déficit hídrico",
+      "enlaces": [
+        {
+          "texto": "Leer la nota de la Facultad de Ciencias",
+          "url": "https://fciencias.userena.cl/academico-de-la-universidad-de-la-serena-fortalece-colaboracion-cientifica-internacional-tras-pasantia-en-austria/"
+        }
+      ]
+    },
+    {
+      "id": "2026-01-anid-foto-bio-priming",
+      "fecha": "2026-01-06",
+      "fecha_texto": "Enero de 2026",
+      "tipo": "Proyecto",
+      "titulo": "ANID adjudica el proyecto de foto-bio-priming para enfrentar la escasez hídrica",
+      "texto": "El proyecto ACEH250025 del Fondo de Agricultura en Escasez Hídrica desarrollará protocolos de foto-bio-priming para mejorar la resistencia de especies hortofrutícolas a la escasez de agua (2026–2027).",
+      "imagen": "",
+      "alt": "",
+      "enlaces": []
+    }
+  ]
+}

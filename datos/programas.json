@@ -1,0 +1,41 @@
+{
+  "_nota": "Programas de postgrado en que participa el responsable. Se enlaza al sitio oficial; no se copian requisitos, aranceles ni fechas.",
+  "programas": [
+    {
+      "nombre": "Doctorado en Biología y Ecología Aplicada (Dr. BEA)",
+      "institucion": "Universidad de La Serena y Universidad Católica del Norte, con CEAZA e INIA Intihuasi",
+      "participacion": "Miembro del claustro",
+      "url": "https://www.dr-bea.cl",
+      "logo_claro": "assets/img/logos/dr_bea_claro.png",
+      "logo_oscuro": "assets/img/logos/dr_bea_oscuro.png",
+      "alt": "Logo del Doctorado en Biología y Ecología Aplicada"
+    },
+    {
+      "nombre": "Doctorado en Ciencias Biológicas mención Ecología de Zonas Áridas (Dr. EZA)",
+      "institucion": "Universidad de La Serena",
+      "participacion": "Miembro del claustro",
+      "url": "https://www.dr-eza.cl",
+      "logo_claro": "assets/img/logos/dr_eza_claro.png",
+      "logo_oscuro": "assets/img/logos/dr_eza_oscuro.png",
+      "alt": "Logo del Doctorado en Ecología de Zonas Áridas"
+    },
+    {
+      "nombre": "Magíster en Ciencias Biológicas mención Ecología de Zonas Áridas",
+      "institucion": "Universidad de La Serena, Departamento de Biología",
+      "participacion": "Colaborador",
+      "url": "https://vipuls.userena.cl/es/postgrado/programas/magister/ciencias-biologicas-mencion-ecologia-de-zonas-aridas/",
+      "logo_claro": "assets/img/logos/uls_claro.png",
+      "logo_oscuro": "assets/img/logos/uls_oscuro.png",
+      "alt": "Logo de la Universidad de La Serena"
+    },
+    {
+      "nombre": "Magíster en Manejo de Suelos y Aguas",
+      "institucion": "Universidad de Chile, Facultad de Ciencias Agronómicas",
+      "participacion": "Colaborador",
+      "url": "https://uchile.cl/postgrados/45981/manejo-de-suelos-y-aguas",
+      "logo_claro": "assets/img/logos/uchile_claro.jpg",
+      "logo_oscuro": "assets/img/logos/uchile_oscuro.png",
+      "alt": "Logo de la Universidad de Chile"
+    }
+  ]
+}
