@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Laboratorio de Interacción Planta-Ambiente · Universidad de La Serena</title>
+<meta name="description" content="Laboratorio de Interacción Planta-Ambiente (Laboratorio IPA), Departamento de Agronomía, Universidad de La Serena. Ecofisiología de cultivos para un ambiente más árido.">
+<meta property="og:title" content="Laboratorio de Interacción Planta-Ambiente">
+<meta property="og:description" content="Ecofisiología de cultivos para un ambiente más árido. Departamento de Agronomía, Universidad de La Serena.">
+<meta property="og:image" content="assets/img/fotos/portada.jpg">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="assets/css/sitio.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap head-row" style="position:relative">
+    <a class="brand" href="#inicio" data-go="inicio" aria-label="Laboratorio de Interacción Planta-Ambiente, inicio">
+      <img class="logo-claro" src="assets/img/logos/ipa_horizontal_claro.png" alt="Laboratorio de Interacción Planta-Ambiente">
+      <img class="logo-oscuro" src="assets/img/logos/ipa_horizontal_oscuro.png" alt="Laboratorio de Interacción Planta-Ambiente">
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menú</button>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="#inicio" data-go="inicio" data-es="Inicio" data-en="Home">Inicio</a>
+      <a href="#investigacion" data-go="investigacion" data-es="Investigación" data-en="Research">Investigación</a>
+      <a href="#equipo" data-go="equipo" data-es="Equipo" data-en="Team">Equipo</a>
+      <a href="#servicios" data-go="servicios" data-es="Servicios y vinculación" data-en="Services &amp; outreach">Servicios y vinculación</a>
+      <a href="#tesis" data-go="tesis" data-es="Oferta de tesis y trabajos" data-en="Theses &amp; positions">Oferta de tesis y trabajos</a>
+      <a href="#contacto" data-go="contacto" data-es="Contacto" data-en="Contact">Contacto</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Idioma">
+      <button type="button" id="langEs" aria-pressed="true">ES</button>
+      <button type="button" id="langEn" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+<div class="en-banner" id="enBanner" hidden><div class="wrap">English version in preparation. Menu labels are shown in English; page content is still in Spanish.</div></div>
+
+<!-- ============ 1. INICIO ============ -->
+<main id="p-inicio" class="page">
+  <div class="wrap hero">
+    <div>
+      <h1 class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Laboratorio de Interacción Planta-Ambiente</h1>
+      <span class="hero-logo">
+        <img class="logo-claro" src="assets/img/logos/ipa_horizontal_claro.png" alt="Laboratorio de Interacción Planta-Ambiente">
+        <img class="logo-oscuro" src="assets/img/logos/ipa_horizontal_oscuro.png" alt="Laboratorio de Interacción Planta-Ambiente">
+      </span>
+      <span class="afil">Departamento de Agronomía · Facultad de Ciencias · Universidad de La Serena</span>
+      <h2 class="h1">Ecofisiología de cultivos para un ambiente más árido</h2>
+      <p class="lead">Trabajamos en la Región de Coquimbo, donde termina el desierto de Atacama. Desde 2010, la megasequía ha desafiado al territorio: adaptarse al déficit hídrico crónico es una condición necesaria para que la agricultura continúe en nuestra región.</p>
+      <div class="btns">
+        <a class="btn" href="#investigacion" data-go="investigacion">Conoce nuestra investigación <span class="arr">→</span></a>
+        <a class="btn ghost" href="#contacto" data-go="contacto">Contacto</a>
+      </div>
+    </div>
+    <figure>
+      <img class="foto" src="assets/img/fotos/portada.jpg" alt="Viñedo en ladera junto a cactáceas en un valle árido de la Región de Coquimbo">
+      <figcaption>Foto: Laboratorio IPA</figcaption>
+    </figure>
+  </div>
+
+  <section class="band">
+    <div class="wrap" style="display:grid;gap:22px">
+      <div class="sec-head" style="margin-bottom:0">
+        <span class="eyebrow">Quiénes somos</span>
+        <h2>Estudiamos cómo responden las plantas cultivadas al ambiente y al manejo</h2>
+      </div>
+      <div class="prose">
+        <p>El Laboratorio de Interacción Planta-Ambiente (IPA) forma parte del Departamento de Agronomía de la Facultad de Ciencias de la Universidad de La Serena, en el Campus Limarí (Ovalle). Lo dirige el Dr. Marco Garrido-Salinas.</p>
+        <p>Investigamos las estrategias de uso del agua y la hidráulica de las plantas, la economía del carbono y la relación fuente–sumidero, y la plasticidad y memoria frente al estrés. Nuestro objetivo es transformar este conocimiento en estrategias para adaptar los sistemas de cultivo al cambio climático, en especial frente a la limitación hídrica, la salinidad y la alta variabilidad ambiental.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band tint">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Líneas de investigación</span>
+        <h2>Tres líneas y un eje transversal</h2>
+        <p class="muted">Las tres líneas responden la misma pregunta desde la planta; el eje lleva sus resultados al huerto y al territorio.</p>
+      </div>
+      <div class="lineas">
+        <a class="linea c1" href="#linea-1" data-go="linea-1">
+          <img src="assets/img/fotos/linea1.jpg" alt="Medición del potencial hídrico de una hoja con cámara de presión">
+          <div class="body"><span class="tag">Línea 1</span><h3>Estrategias de uso de agua e hidráulica de las plantas</h3><p class="q">¿Cómo regulan las especies su estado hídrico, y qué rasgos simples revelan su estrategia?</p><span class="linkmore">Ver más →</span></div>
+        </a>
+        <a class="linea c2" href="#linea-2" data-go="linea-2">
+          <img src="assets/img/fotos/linea2.jpg" alt="Racimo de uva tinta en la planta">
+          <div class="body"><span class="tag">Línea 2</span><h3>Economía del carbono y relación fuente–sumidero</h3><p class="q">¿Cómo reparte la planta su carbono entre crecimiento, reservas y producción bajo estrés?</p><span class="linkmore">Ver más →</span></div>
+        </a>
+        <a class="linea c3" href="#linea-3" data-go="linea-3">
+          <img src="assets/img/fotos/linea3.jpg" alt="Plantas de lechuga y mandarino en un ensayo de priming lumínico">
+          <div class="body"><span class="tag">Línea 3</span><h3>Plasticidad y memoria del estrés</h3><p class="q">¿Puede la historia de una planta, o el lugar de donde proviene, cambiar su respuesta a la sequía?</p><span class="linkmore">Ver más →</span></div>
+        </a>
+        <a class="linea ce" href="#eje" data-go="eje">
+          <img src="assets/img/fotos/eje.jpg" alt="Cuerpo de agua y cerros de un valle agrícola de la Región de Coquimbo">
+          <div class="body"><span class="tag">Eje transversal</span><h3>De la planta al huerto y al territorio</h3><p class="q">Modelos de demanda hídrica y sensores basados en la planta para decidir el riego y planificar el agua.</p><span class="linkmore">Ver más →</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap accesos">
+      <div class="acceso">
+        <div class="txt">
+          <span class="eyebrow">Servicios</span>
+          <h3>Medimos la planta para apoyar decisiones de manejo</h3>
+          <p>Evaluación ecofisiológica de cultivos, demanda hídrica, imágenes aéreas, datos de sensores y análisis de experimentos para productores, asesores e instituciones.</p>
+          <a class="linkmore" href="#servicios" data-go="servicios">Ver servicios →</a>
+        </div>
+        <img src="assets/img/fotos/servicios.jpg" alt="Instrumento de medición de intercambio gaseoso sobre hojas en terreno">
+      </div>
+      <div class="acceso">
+        <div class="txt">
+          <span class="eyebrow">Oferta de tesis y trabajos</span>
+          <h3>Tesis, pasantías y prácticas en el laboratorio</h3>
+          <p>Recibimos estudiantes de pregrado y postgrado, nacionales y extranjeros. Revisa los temas disponibles y postula.</p>
+          <a class="linkmore" href="#tesis" data-go="tesis">Ver temas de tesis →</a>
+        </div>
+        <img src="assets/img/fotos/tesis.jpg" alt="Viñedo junto a un camino en un valle árido">
+      </div>
+    </div>
+  </section>
+
+  <section class="band tint">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Noticias</span>
+        <h2>Lo último del laboratorio</h2>
+      </div>
+      <div class="noticias" id="noticias"></div>
+    </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ 2. INVESTIGACIÓN ============ -->
+<main id="p-investigacion" class="page" hidden>
+  <div class="wrap page-title">
+    <span class="eyebrow">Investigación</span>
+    <h1>Nuestro enfoque</h1>
+  </div>
+  <section class="band" style="padding-top:20px">
+    <div class="wrap enfoque">
+      <div class="prose">
+        <h3>Qué entendemos por ecofisiología vegetal</h3>
+        <p>La ecofisiología vegetal investiga cómo las plantas perciben y responden a su ambiente, conectando procesos como la fotosíntesis, la respiración y las relaciones hídricas con su supervivencia, distribución y productividad. Al integrar escalas que van desde los tejidos hasta los doseles, los ecosistemas y el planeta, ayuda a comprender y anticipar la adaptación de la vegetación y los cultivos ante el estrés y el cambio climático (Ainsworth, Bernacchi y Dohleman, 2016).</p>
+        <p>El laboratorio aplica esta mirada a las plantas cultivadas. La Región de Coquimbo, donde termina el desierto de Atacama, es un laboratorio natural de las condiciones que el cambio climático traerá a otras zonas agrícolas: aquí estudiamos cómo responden los cultivos y llevamos ese conocimiento al manejo.</p>
+        <h3 style="margin-top:12px">Nuestro propósito</h3>
+        <p>Comprender cómo los cultivos perciben y responden a su ambiente y al manejo agronómico, desde los tejidos hasta el huerto y el territorio, para diseñar estrategias que permitan a la agricultura de zonas áridas y semiáridas adaptarse al cambio climático, en especial a la escasez de agua, la salinidad y la variabilidad ambiental.</p>
+      </div>
+      <div style="display:grid;gap:24px">
+        <div class="pregunta" style="margin-top:0">
+          <span class="eyebrow">Pregunta que guía el trabajo</span>
+          <p class="quote">¿A través de qué mecanismos enfrentan los cultivos el déficit hídrico, y cómo convertir ese conocimiento en herramientas para la agricultura de regiones áridas?</p>
+        </div>
+        <div>
+          <span class="eyebrow">Principios de trabajo</span>
+          <ul class="principios" style="margin-top:10px">
+            <li><strong>Medir la planta</strong><span>El estado hídrico y de carbono de la planta como base de cada recomendación.</span></li>
+            <li><strong>Pertinencia territorial</strong><span>Preguntas nacidas de los valles áridos de la Región de Coquimbo.</span></li>
+            <li><strong>Escalar con cuidado</strong><span>De la planta al cultivo, y al territorio.</span></li>
+            <li><strong>Formar y colaborar</strong><span>Estudiantes de pregrado y postgrado, y redes con centros nacionales e internacionales.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band tint" id="lineas">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Líneas de investigación</span>
+        <h2>Tres líneas desde la planta, un eje hacia el territorio</h2>
+      </div>
+      <div class="esquema-wrap" role="img" aria-label="Esquema: la línea 1 trabaja desde el tejido hasta el huerto; las líneas 2 y 3, entre el tejido y la planta; el eje transversal lleva los resultados desde la planta al huerto y al territorio.">
+        <div class="esquema">
+          <span></span><span class="esc">Tejido</span><span class="esc">Planta</span><span class="esc">Huerto</span><span class="esc">Territorio</span>
+          <span class="lab">Línea 1</span><span class="bar c1" style="grid-column:2 / 5">Uso de agua e hidráulica</span>
+          <span class="lab">Línea 2</span><span class="bar c2" style="grid-column:2 / 4">Carbono y fuente–sumidero</span>
+          <span class="lab">Línea 3</span><span class="bar c3" style="grid-column:2 / 4">Plasticidad y memoria del estrés</span>
+          <span class="lab">Eje transversal</span><span class="bar ce e" style="grid-column:3 / 6;margin-right:18px">De la planta al huerto y al territorio</span>
+          <span class="note">"Ecofisiología de cultivos" es el paraguas disciplinar que reúne las tres líneas.</span>
+        </div>
+      </div>
+
+      <div style="margin-top:36px">
+        <details class="linea-det c1" id="linea-1">
+          <summary>
+            <span class="tag">Línea 1</span>
+            <h3>Estrategias de uso de agua e hidráulica de las plantas</h3>
+            <p class="q"><strong>Pregunta.</strong> ¿Cómo regulan las especies su estado hídrico, y qué rasgos simples revelan su estrategia?</p>
+            <span class="tog"><span class="mas">Ver más</span><span class="menos">Ver menos</span></span>
+          </summary>
+          <div class="det">
+            <p class="prose">Estudiamos los mecanismos que subyacen a la respuesta estomática e hidráulica de las especies a la disponibilidad de agua, así como los rasgos que se asocian a estas respuestas. Nos interesa conocer el efecto de diversos estreses osmóticos (hídrico, salino, térmico) y su interacción con tecnologías y manejos agronómicos como el riego, los portainjertos y los bioestimulantes.</p>
+            <h4>Investigaciones relacionadas</h4>
+            <ul class="rel" data-rel="1"></ul>
+          </div>
+        </details>
+        <details class="linea-det c2" id="linea-2">
+          <summary>
+            <span class="tag">Línea 2</span>
+            <h3>Economía del carbono y relación fuente–sumidero</h3>
+            <p class="q"><strong>Pregunta.</strong> ¿Cómo reparte la planta su carbono entre crecimiento, reservas y producción bajo estrés biótico y abiótico?</p>
+            <span class="tog"><span class="mas">Ver más</span><span class="menos">Ver menos</span></span>
+          </summary>
+          <div class="det">
+            <p class="prose">Estudiamos cómo la planta reparte el carbono entre las hojas que lo fijan (fuentes) y los órganos que lo demandan (sumideros), como frutos, brotes, raíces y reservas, y cómo ese balance regula la fotosíntesis, el crecimiento y el rendimiento. Nos interesa entender por qué especies con distinto hábito foliar, como la vid (<i>Vitis vinifera</i>) caducifolia y el olivo (<i>Olea europaea</i>) siempreverde, difieren en su sensibilidad a la carga frutal, y cómo la demanda de los sumideros se transmite a la hoja a través del control estomático. Con manipulaciones de la carga frutal, el anillado y el sombreamiento, y con rasgos de inversión de carbono en hoja y tallo, buscamos bases para el manejo de la carga frutal y para modelar el carbono de los cultivos bajo estrés biótico y abiótico.</p>
+            <h4>Investigaciones relacionadas</h4>
+            <ul class="rel" data-rel="2"></ul>
+          </div>
+        </details>
+        <details class="linea-det c3" id="linea-3">
+          <summary>
+            <span class="tag">Línea 3</span>
+            <h3>Plasticidad y memoria del estrés</h3>
+            <p class="q"><strong>Pregunta.</strong> ¿Puede la historia de una planta, o el lugar de donde proviene, cambiar su respuesta a la sequía?</p>
+            <span class="tog"><span class="mas">Ver más</span><span class="menos">Ver menos</span></span>
+          </summary>
+          <div class="det">
+            <p class="prose">Estudiamos cómo la experiencia previa de una planta modifica su respuesta al estrés: la memoria que deja una sequía anterior, la huella del ambiente de origen del material vegetal y la plasticidad de sus rasgos frente al déficit hídrico. Comparamos procedencias de una misma variedad y especies nativas y cultivadas, y evaluamos estímulos que preparan a la planta antes del estrés, como la luz y los microorganismos promotores del crecimiento. Con este conocimiento buscamos diseñar manejos que aumenten la resiliencia de los cultivos al cambio climático.</p>
+            <h4>Investigaciones relacionadas</h4>
+            <ul class="rel" data-rel="3"></ul>
+          </div>
+        </details>
+        <details class="linea-det ce" id="eje">
+          <summary>
+            <span class="tag">Eje transversal</span>
+            <h3>De la planta al huerto y al territorio</h3>
+            <p class="q">Llevamos lo que aprendemos de la planta a la escala del huerto y del territorio.</p>
+            <span class="tog"><span class="mas">Ver más</span><span class="menos">Ver menos</span></span>
+          </summary>
+          <div class="det">
+            <p class="prose">Usamos modelos de estimación de la demanda hídrica de los cultivos, calibrados con mediciones en la planta, para apoyar decisiones de riego y de planificación del agua. Desarrollamos sensores basados en la planta para el seguimiento de la fenología, el estado hídrico y la demanda hídrica de los cultivos.</p>
+            <h4>Investigaciones relacionadas</h4>
+            <ul class="rel" data-rel="e"></ul>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="proyectos">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Proyectos en curso</span>
+        <h2>Lo que desarrollamos hoy desde la Universidad de La Serena</h2>
+      </div>
+      <div class="tabla-wrap">
+        <table>
+          <thead><tr><th>Proyecto</th><th>Fuente y código</th><th>Rol</th><th>Período</th><th>Línea</th></tr></thead>
+          <tbody id="tProyectos"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="band tint">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Publicaciones recientes</span>
+        <h2>Artículos 2026</h2>
+      </div>
+      <ul class="pubs" id="pubsRecientes"></ul>
+      <div class="btns" style="margin-top:24px"><a class="btn" href="#publicaciones" data-go="publicaciones">Ver todas las publicaciones <span class="arr">→</span></a></div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ 3. EQUIPO ============ -->
+<main id="p-equipo" class="page" hidden>
+  <div class="wrap page-title">
+    <span class="eyebrow">Equipo</span>
+    <h1>Quiénes hacen el laboratorio</h1>
+  </div>
+  <section class="band" style="padding-top:20px">
+    <div class="wrap resp">
+      <div class="retrato foto"><img src="assets/img/equipo/Garrido_Marco.jpg" alt="Retrato de Marco Garrido-Salinas"></div>
+      <div style="display:grid;gap:16px">
+        <span class="eyebrow">Responsable del laboratorio</span>
+        <h2>Dr. Marco Garrido-Salinas</h2>
+        <p class="prose">Marco Garrido-Salinas es ingeniero agrónomo y doctor en Ciencias Silvoagropecuarias y Veterinarias por la Universidad de Chile. Es académico del Departamento de Agronomía de la Universidad de La Serena, donde dirige el Laboratorio IPA. Estudia las relaciones hídricas y la hidráulica de frutales y especies de zonas áridas.</p>
+        <div class="perfiles">
+          <a href="https://orcid.org/0000-0002-8424-0540" target="_blank" rel="noopener">ORCID</a>
+          <a href="https://scholar.google.com/citations?user=74leBl4AAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+          <a href="https://www.researchgate.net/profile/Marco-Garrido-Salinas" target="_blank" rel="noopener">ResearchGate</a>
+        </div>
+        <div class="btns"><a class="btn" href="#perfil" data-go="perfil">Ver perfil completo <span class="arr">→</span></a></div>
+      </div>
+    </div>
+  </section>
+  <section class="band tint">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Integrantes</span>
+        <h2>Equipo de investigación</h2>
+      </div>
+      <div id="equipo"></div>
+    </div>
+  </section>
+  <section class="band" id="alumni">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Alumni</span>
+        <h2>Quienes pasaron por el laboratorio</h2>
+        <p class="muted">Estudiantes e investigadores que hicieron su tesis, pasantía o trabajo con nosotros, y dónde están hoy.</p>
+      </div>
+      <div id="alumniLista"></div>
+    </div>
+  </section>
+  <section class="band tint">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Docencia</span>
+        <h2>Asignaturas a cargo</h2>
+        <p class="muted">Carrera de Ingeniería Agronómica, Universidad de La Serena.</p>
+      </div>
+      <div class="asig">
+        <div>Viticultura y Enología<small>Ingeniería Agronómica</small></div>
+        <div>Producción de Frutales Caducos<small>Ingeniería Agronómica</small></div>
+        <div>Procesos Agroalimentarios y Mecanización<small>Ingeniería Agronómica</small></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ 4. SERVICIOS Y VINCULACIÓN ============ -->
+<main id="p-servicios" class="page" hidden>
+  <div class="wrap page-title">
+    <span class="eyebrow">Servicios y vinculación</span>
+    <h1>Llevamos lo que aprendemos de las plantas a quienes toman decisiones sobre el agua y los huertos</h1>
+  </div>
+  <section class="band" style="padding-top:28px">
+    <div class="wrap two">
+      <div style="display:grid;gap:18px">
+        <h2>Servicios del laboratorio</h2>
+        <p>Ponemos nuestras capacidades a disposición de productores, asesores, empresas e instituciones.</p>
+        <ul class="lista">
+          <li>Evaluación de variables ecofisiológicas y agronómicas en cultivos: estado hídrico, morfoanatomía, estado nutricional, asignación de carbono, crecimiento y productividad, entre otras.</li>
+          <li>Toma y análisis de imágenes aéreas.</li>
+          <li>Estimación de la demanda hídrica de los cultivos.</li>
+          <li>Manejo, interpretación y uso de datos meteorológicos y de sensores de agua en el suelo.</li>
+          <li>Diseño y seguimiento de experimentos.</li>
+          <li>Análisis estadístico de datos experimentales.</li>
+        </ul>
+        <div class="btns"><a class="btn" href="#contacto" data-forms="servicio" target="_blank" rel="noopener">Solicitar servicio <span class="arr">→</span></a></div>
+      </div>
+      <div style="display:grid;gap:18px">
+        <figure style="margin:0"><img src="assets/img/fotos/servicios.jpg" alt="Instrumento de medición de intercambio gaseoso sobre hojas en terreno" style="width:100%;border-radius:var(--radius);display:block;aspect-ratio:3/2;object-fit:cover"><figcaption class="credit">Foto: Laboratorio IPA</figcaption></figure>
+        <h3>Equipamiento</h3>
+        <div class="equip">
+          <span>Cámara de presión</span><span>Porómetro</span><span>Sensor de nitrógeno foliar y de granos</span><span>Dataloggers, sensores de agua en el suelo y estaciones meteorológicas portátiles</span><span>Espectrofotómetro</span><span>Estufas de secado y congeladores</span><span>Microscopios y cámaras USB</span><span>Dron con cámara RGB y térmica</span><span>Kit de muestreo de suelo y raíces</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="band tint">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Vinculación con el medio</span>
+        <h2>Con el territorio y con la comunidad científica</h2>
+      </div>
+      <div class="vinc">
+        <article class="vcard destacada">
+          <span class="tag ce">Desde 2024 · mensual</span>
+          <h3>Análisis Agronómico del Boletín Climático Región de Coquimbo (CEAZA)</h3>
+          <p>Cada mes escribimos la sección de recomendaciones de manejo agronómico del boletín climático regional, a partir de las condiciones del mes.</p>
+          <span class="pub-t">Productores, asesores y público general</span>
+          <a class="linkmore" href="https://boletin.ceazamet.cl/index.php?pag=historicos" target="_blank" rel="noopener">Ver archivo histórico del boletín →</a>
+        </article>
+        <article class="vcard">
+          <span class="tag c3">2024–2025</span>
+          <h3>Evaluación y Difusión Nueva Genética</h3>
+          <p>Coordinación de la consultoría del Programa Estratégico Regional Frutícola de Coquimbo.</p>
+          <span class="pub-t">Sector frutícola regional</span>
+        </article>
+        <article class="vcard">
+          <span class="tag c1">2025–2026</span>
+          <h3>Capacitación de profesionales</h3>
+          <p>Programa de gestión del recurso hídrico del Norte Chico (Comisión Nacional de Riego, 2025) y diplomado en gestión de riesgos de desastres agrícolas (INDAP, 2026).</p>
+          <span class="pub-t">Profesionales y técnicos del agro</span>
+        </article>
+        <article class="vcard">
+          <span class="tag c2">2024</span>
+          <h3>Libros técnicos</h3>
+          <p><a href="https://doi.org/10.34720/kq86-5b06" target="_blank" rel="noopener">Chimbarongo capital del mimbre: manual técnico de producción sostenible de sauce mimbre</a> y <a href="https://doi.org/10.34720/kze3-rn79" target="_blank" rel="noopener">Amaranto: principios y experiencias para su cultivo</a>.</p>
+          <span class="pub-t">Agricultores y asesores</span>
+        </article>
+        <article class="vcard">
+          <img class="redlev logo-claro" src="assets/img/logos/redlev_claro.png" alt="Logo de REDLEV">
+          <img class="redlev logo-oscuro" src="assets/img/logos/redlev_oscuro.png" alt="Logo de REDLEV">
+          <h3>Red Latinoamericana de Ecofisiología Vegetal</h3>
+          <p>Formamos parte del comité de REDLEV.</p>
+          <span class="pub-t">Comunidad científica latinoamericana</span>
+          <a class="linkmore" href="https://redlev.github.io" target="_blank" rel="noopener">redlev.github.io →</a>
+        </article>
+        <article class="vcard">
+          <span class="tag co">La Serena, 2025</span>
+          <h3>InterDrought VIII</h3>
+          <p>Participamos en el comité local de la conferencia internacional sobre sequía InterDrought VIII.</p>
+          <span class="pub-t">Comunidad científica internacional</span>
+        </article>
+      </div>
+      <div class="galeria">
+        <figure><img src="assets/img/fotos/vinculacion_agrivoltaico.jpg" alt="Visita al prototipo agrivoltaico con paneles solares y plantas de aloe en macetas"><figcaption>Prototipo agrivoltaico en Río Hurtado</figcaption></figure>
+        <figure><img src="assets/img/fotos/vinculacion_vinedo.jpg" alt="Estudiantes y profesionales recorren un viñedo en terreno"><figcaption>Actividad en terreno en un viñedo</figcaption></figure>
+        <figure><img src="assets/img/fotos/vinculacion_bodega.jpg" alt="Grupo escucha una explicación en la sala de barricas de una bodega"><figcaption>Visita a una bodega</figcaption></figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ 5. OFERTA DE TESIS Y TRABAJOS ============ -->
+<main id="p-tesis" class="page" hidden>
+  <div class="wrap page-title">
+    <span class="eyebrow">Oferta de tesis y trabajos</span>
+    <h1>Investiga con nosotros</h1>
+    <p class="lead">Recibimos estudiantes de pregrado y postgrado para tesis, pasantías y prácticas, y publicamos aquí las posiciones de trabajo cuando existen.</p>
+  </div>
+  <section class="band" style="padding-top:28px">
+    <div class="wrap two">
+      <div style="display:grid;gap:18px">
+        <h2>Temas de tesis disponibles</h2>
+        <ol class="temas">
+          <li><div>Evaluación de la estrategia de respuesta a la sequía de especies frutales.<div class="tline"><span class="tag c1">Línea 1</span></div></div></li>
+          <li><div>Evaluación de la productividad de agua de las principales especies frutales de la Región de Coquimbo.<div class="tline"><span class="tag ce">Eje transversal</span></div></div></li>
+          <li><div>Modelación del requerimiento hídrico de frutales en la Región de Coquimbo.<div class="tline"><span class="tag ce">Eje transversal</span></div></div></li>
+          <li><div>Seguimiento fenológico de frutales a través de herramientas de inteligencia artificial.<div class="tline"><span class="tag ce">Eje transversal</span></div></div></li>
+        </ol>
+        <p class="ui muted" style="font-size:.85rem">¿Tienes otro tema en mente? Puedes proponerlo en el formulario.</p>
+      </div>
+      <div style="display:grid;gap:22px">
+        <div style="display:grid;gap:10px">
+          <h3>Pasantías y prácticas</h3>
+          <p>Recibimos estudiantes nacionales y extranjeros para pasantías de investigación y prácticas profesionales asociadas a nuestras líneas.</p>
+        </div>
+        <div style="display:grid;gap:10px">
+          <h3>Posiciones abiertas</h3>
+          <p class="muted">No hay posiciones abiertas en este momento. Cuando exista un cargo, como asistente de investigación o postdoctorado, lo publicaremos aquí con su descripción, requisitos y plazo.</p>
+        </div>
+        <div class="btns"><a class="btn" href="#contacto" data-forms="postular" target="_blank" rel="noopener">Postular <span class="arr">→</span></a></div>
+      </div>
+    </div>
+  </section>
+  <section class="band tint" id="postgrado">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Programas de postgrado</span>
+        <h2>Magíster y doctorado en el laboratorio</h2>
+        <p>Quienes quieran hacer un magíster o un doctorado con nosotros pueden hacerlo a través de los programas en que participa el responsable del laboratorio. La tesis se desarrolla en el Laboratorio IPA, dentro de sus líneas, y el estudiante se matricula en el programa que elija, según sus requisitos y plazos de postulación.</p>
+      </div>
+      <div class="progs" id="programas"></div>
+      <p class="ui muted" style="font-size:.85rem;margin-top:16px">Requisitos, aranceles y fechas de postulación están en el sitio oficial de cada programa.</p>
+    </div>
+  </section>
+</main>
+
+<!-- ============ 6. CONTACTO ============ -->
+<main id="p-contacto" class="page" hidden>
+  <div class="wrap page-title">
+    <span class="eyebrow">Contacto</span>
+    <h1>Escríbenos</h1>
+    <p class="lead">Para consultas, solicitudes de servicio o postulaciones a tesis, pasantías y trabajos. Respondemos al correo que indiques.</p>
+  </div>
+  <section class="band" style="padding-top:28px">
+    <div class="wrap contacto">
+      <div class="forms-embed">
+        <iframe id="formsFrame" title="Formulario de contacto del Laboratorio de Interacción Planta-Ambiente" loading="lazy"></iframe>
+        <p class="ui muted" id="formsAlt">¿No se ve el formulario? <a id="formsLink" href="#" target="_blank" rel="noopener">Ábrelo en una pestaña nueva →</a></p>
+      </div>
+      <div>
+        <div class="dato"><span class="k">Dirección</span><span class="v" style="user-select:text">Campus Limarí, Universidad de La Serena<br>Av. La Paz 1108, Ovalle<br>Región de Coquimbo, Chile</span></div>
+        <div class="dato"><span class="k">Teléfono de oficina</span><span class="v">+56 51 2554902</span></div>
+        <div class="dato"><span class="k">Adscripción</span><span class="v" style="user-select:text;font-weight:500;font-size:.98rem">Departamento de Agronomía, Facultad de Ciencias</span></div>
+        <div class="mapa">
+          <div><div class="pin"></div><p>Campus Limarí<br><span class="muted">Av. La Paz 1108, Ovalle</span></p>
+          <p style="margin-top:10px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+La+Paz+1108,+Ovalle,+Chile" target="_blank" rel="noopener">Abrir en el mapa →</a></p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ SUBPÁGINA: PUBLICACIONES COMPLETAS ============ -->
+<main id="p-publicaciones" class="page" hidden>
+  <div class="wrap page-title">
+    <div class="crumb"><a href="#investigacion" data-go="investigacion">← Investigación</a></div>
+    <span class="eyebrow">Publicaciones completas</span>
+    <h1>Artículos y libros</h1>
+    <p class="lead">29 artículos en revistas indexadas en Web of Science (2013–2026) y 3 libros técnicos. Cada título enlaza a su DOI.</p>
+  </div>
+  <section class="band" style="padding-top:24px">
+    <div class="wrap">
+      <div class="filtros">
+        <div class="chips" id="fAnio"><span class="lbl">Año</span></div>
+        <div class="chips" id="fLinea"><span class="lbl">Línea</span></div>
+      </div>
+      <p class="count" id="pubCount" aria-live="polite"></p>
+      <ul class="pubs" id="pubsTodas"></ul>
+      <h2 style="margin-top:44px;margin-bottom:8px">Libros</h2>
+      <ul class="pubs" id="libros"></ul>
+    </div>
+  </section>
+</main>
+
+<!-- ============ SUBPÁGINA: PERFIL COMPLETO ============ -->
+<main id="p-perfil" class="page" hidden>
+  <div class="wrap page-title">
+    <div class="crumb"><a href="#equipo" data-go="equipo">← Equipo</a></div>
+    <span class="eyebrow">Perfil completo del responsable</span>
+    <h1>Dr. Marco Garrido-Salinas</h1>
+  </div>
+  <section class="band" style="padding-top:24px">
+    <div class="wrap perfil">
+      <div style="display:grid;gap:16px;align-content:start">
+        <div class="retrato foto"><img src="assets/img/equipo/Garrido_Marco.jpg" alt="Retrato de Marco Garrido-Salinas"></div>
+      </div>
+      <div style="display:grid;gap:28px;min-width:0">
+        <div class="prose">
+          <p>Marco Garrido-Salinas es ingeniero agrónomo, magíster en Ciencias Agropecuarias y doctor en Ciencias Silvoagropecuarias y Veterinarias (2018) por la Universidad de Chile. Desde 2024 es académico del Departamento de Agronomía de la Universidad de La Serena, donde dirige el Laboratorio IPA. Entre 2018 y 2024 fue académico del Departamento de Producción Agrícola de la Universidad de Chile y director de su Centro de Estudios de Zonas Áridas (CEZA).</p>
+          <p>Su investigación se centra en las relaciones hídricas y la hidráulica de frutales y especies de zonas áridas. Es editor asociado de <em>Frontiers in Sustainable Food Systems</em> (sección Crop Biology and Sustainability). Es miembro del claustro de los doctorados en Biología y Ecología Aplicada (Universidad de La Serena y Universidad Católica del Norte) y en Ciencias Biológicas mención Ecología de Zonas Áridas (Universidad de La Serena), y colaborador de los magísteres en Ciencias Biológicas mención Ecología de Zonas Áridas (Universidad de La Serena) y en Manejo de Suelos y Aguas (Universidad de Chile). Está a cargo de las asignaturas Viticultura y Enología, Producción de Frutales Caducos, y Procesos Agroalimentarios y Mecanización, en la carrera de Ingeniería Agronómica de la Universidad de La Serena.</p>
+        </div>
+        <div class="prose">
+          <h3>Trayectoria</h3>
+          <p>Ha dirigido un proyecto FONDECYT de Iniciación (2019–2022) y ha participado como coinvestigador en proyectos FONDECYT Regular, FIA, FIC regional e INNOVA. Ha guiado o coguiado 25 tesis de pregrado, magíster y doctorado en la Universidad de Chile y la Universidad de La Serena.</p>
+        </div>
+        <div style="display:grid;gap:12px">
+          <h3>Proyectos en desarrollo</h3>
+          <ul class="lista" id="perfilProyectos"></ul>
+        </div>
+        <div style="display:grid;gap:12px">
+          <h3>Publicaciones y perfiles de autor</h3>
+          <dl class="ids">
+            <div><dt>ORCID</dt><dd><a href="https://orcid.org/0000-0002-8424-0540" target="_blank" rel="noopener">0000-0002-8424-0540</a></dd></div>
+            <div><dt>Web of Science</dt><dd>ResearcherID O-6046-2015</dd></div>
+            <div><dt>Scopus</dt><dd>Author ID 55791073700</dd></div>
+            <div><dt>Google Scholar</dt><dd><a href="https://scholar.google.com/citations?user=74leBl4AAAAJ" target="_blank" rel="noopener">Perfil</a></dd></div>
+            <div><dt>ResearchGate</dt><dd><a href="https://www.researchgate.net/profile/Marco-Garrido-Salinas" target="_blank" rel="noopener">Perfil</a></dd></div>
+          </dl>
+          <div class="btns" style="margin-top:8px"><a class="btn" href="#publicaciones" data-go="publicaciones">Ver publicaciones completas <span class="arr">→</span></a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div>
+      <div class="foot-logo">
+        <img class="logo-claro" src="assets/img/logos/ipa_horizontal_claro.png" alt="Laboratorio de Interacción Planta-Ambiente">
+        <img class="logo-oscuro" src="assets/img/logos/ipa_horizontal_oscuro.png" alt="Laboratorio de Interacción Planta-Ambiente">
+      </div>
+      <address>Laboratorio de Interacción Planta-Ambiente<br>Departamento de Agronomía, Facultad de Ciencias<br>Universidad de La Serena · Campus Limarí<br>Av. La Paz 1108, Ovalle, Región de Coquimbo, Chile<br>Teléfono +56 51 2554902</address>
+    </div>
+    <div>
+      <h4>Perfiles de autor</h4>
+      <ul class="foot-links">
+        <li><a href="https://orcid.org/0000-0002-8424-0540" target="_blank" rel="noopener">ORCID</a></li>
+        <li><a href="https://scholar.google.com/citations?user=74leBl4AAAAJ" target="_blank" rel="noopener">Google Scholar</a></li>
+        <li><a href="https://www.researchgate.net/profile/Marco-Garrido-Salinas" target="_blank" rel="noopener">ResearchGate</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Sitio</h4>
+      <ul class="foot-links">
+        <li><a href="#investigacion" data-go="investigacion">Investigación</a></li>
+        <li><a href="#publicaciones" data-go="publicaciones">Publicaciones completas</a></li>
+        <li><a href="#servicios" data-go="servicios">Servicios y vinculación</a></li>
+        <li><a href="#tesis" data-go="tesis">Oferta de tesis y trabajos</a></li>
+        <li><a href="#contacto" data-go="contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="instituciones">
+      <div class="inst-grupo">
+        <h4>Instituciones principales</h4>
+        <div class="logos">
+          <img class="logo-claro" src="assets/img/logos/uls_claro.png" alt="Universidad de La Serena">
+          <img class="logo-oscuro" src="assets/img/logos/uls_oscuro.png" alt="Universidad de La Serena">
+          <img class="dep logo-claro" src="assets/img/logos/agronomia_claro.png" alt="Departamento de Agronomía, Universidad de La Serena">
+          <img class="dep logo-oscuro" src="assets/img/logos/agronomia_oscuro.png" alt="Departamento de Agronomía, Universidad de La Serena">
+        </div>
+      </div>
+      <div class="inst-grupo">
+        <h4>Instituciones asociadas</h4>
+        <div class="logos">
+          <img class="logo-claro" src="assets/img/logos/redlev_claro.png" alt="REDLEV, Red Latinoamericana de Ecofisiología Vegetal">
+          <img class="logo-oscuro" src="assets/img/logos/redlev_oscuro.png" alt="REDLEV, Red Latinoamericana de Ecofisiología Vegetal">
+          <span class="hueco">Espacio para nuevas instituciones asociadas</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 Laboratorio de Interacción Planta-Ambiente · Universidad de La Serena</span>
+    <span>Fotografías: Laboratorio IPA</span>
+  </div>
+</footer>
+
+<script src="assets/js/sitio.js"></script>
+</body>
+</html>

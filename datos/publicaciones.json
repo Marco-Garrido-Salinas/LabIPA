@@ -1,0 +1,385 @@
+{
+  "_nota": "Artículos en revistas indexadas (WoS) y libros. \"lineas\": 1, 2, 3, eje u otras. \"cita_corta\" (autor y año) hace que el artículo aparezca en \"Investigaciones relacionadas\" de sus líneas.",
+  "articulos": [
+    {
+      "anio": 2026,
+      "autores": "Silva P., Pardo I., Fuenzalida A., Alfaro C., Garrido-Salinas M., Acevedo E., Opazo M.",
+      "titulo": "Genetic progress in yield, biomass, and trait trade-offs in Chilean durum wheat before and after the Green Revolution under Mediterranean irrigated conditions",
+      "revista": "Frontiers in Sustainable Food Systems",
+      "volumen": "10: 1849815",
+      "doi": "10.3389/fsufs.2026.1849815",
+      "lineas": [
+        "2"
+      ],
+      "cita_corta": "Silva et al., 2026"
+    },
+    {
+      "anio": 2026,
+      "autores": "Faúndez-Urbina C., Pantoja F., Garrido-Salinas M., Camacho-Umaña M., Aracena A., Campos M., Zhao G., Rakonjac N., Elgueta S.",
+      "titulo": "Screening potential atrazine leaching using an analytical model under contrasting hydroclimatic conditions",
+      "revista": "Agronomy",
+      "volumen": "16(12): 1152",
+      "doi": "10.3390/agronomy16121152",
+      "lineas": [
+        "otras"
+      ],
+      "cita_corta": ""
+    },
+    {
+      "anio": 2026,
+      "autores": "Garrido-Salinas M., Puelles A., Peralta-Scholz M. J., Villalobos-Soublett E., Opazo I., Verdugo-Vásquez N., Corradini F., Faúndez C.",
+      "titulo": "Preliminary assessment of stomatal regulation in <i>Vitis vinifera</i> L. cv. País from contrasting provenances under water deficit",
+      "revista": "Agriculture",
+      "volumen": "16(12): 1281",
+      "doi": "10.3390/agriculture16121281",
+      "lineas": [
+        "3"
+      ],
+      "cita_corta": "Garrido-Salinas et al., 2026"
+    },
+    {
+      "anio": 2026,
+      "autores": "Garrido-Salinas M., Peralta-Scholz M. J., Ibáñez C. et al.",
+      "titulo": "Assessing the hydraulic strategy of <i>Neltuma tamarugo</i>: insights into the conservation of a key strict phreatophyte species under decline of the phreatic level in the Atacama Desert",
+      "revista": "Trees",
+      "volumen": "40: 75",
+      "doi": "10.1007/s00468-026-02780-9",
+      "lineas": [
+        "1"
+      ],
+      "cita_corta": "Garrido-Salinas et al., 2026"
+    },
+    {
+      "anio": 2026,
+      "autores": "Pardo A., Infante R., Otárola J., Garrido-Salinas M.",
+      "titulo": "Conservative water-use strategy in walnut (<i>Juglans regia</i>) cv. 'Chandler' grafted onto rootstocks differing in root hydraulic conductance and vigor",
+      "revista": "Plant and Soil",
+      "volumen": "",
+      "doi": "10.1007/s11104-026-08293-1",
+      "lineas": [
+        "1"
+      ],
+      "cita_corta": ""
+    },
+    {
+      "anio": 2026,
+      "autores": "Peña-Neira A., Garrido-Salinas M., Estay K., Seguel O., Pastenes C., Sepúlveda C., Gil i Cortiella M.",
+      "titulo": "Chemical profile and phenolic composition of commercial Chilean Pinot Noir wines from clonal and mass-selection",
+      "revista": "Plants",
+      "volumen": "15(3): 359",
+      "doi": "10.3390/plants15030359",
+      "lineas": [
+        "otras"
+      ],
+      "cita_corta": ""
+    },
+    {
+      "anio": 2025,
+      "autores": "Baginsky C., Cubillos D., Silva P., Donoso A., Garrido-Salinas M.",
+      "titulo": "<i>Amaranthus cruentus</i> genotypes exhibit higher seed yield and yield stability than <i>Amaranthus hypochondriacus</i> genotypes across four environments in central Chile",
+      "revista": "International Journal of Plant Production",
+      "volumen": "20: 8",
+      "doi": "10.1007/s42106-025-00392-w",
+      "lineas": [
+        "2"
+      ],
+      "cita_corta": ""
+    },
+    {
+      "anio": 2025,
+      "autores": "Opazo I., Villalobos-González L., Garrido M., Faúndez C., Toro G., Salvatierra A., Ortiz M., Matamala M., Moreno B., Pimentel P.",
+      "titulo": "Rootstock-driven interactions for mitigating drought stress in grafted <i>Prunus</i> species",
+      "revista": "Plant and Soil",
+      "volumen": "",
+      "doi": "10.1007/s11104-025-07721-y",
+      "lineas": [
+        "1"
+      ],
+      "cita_corta": "Opazo et al., 2025"
+    },
+    {
+      "anio": 2025,
+      "autores": "Villalobos-Soublett E., Verdugo-Vásquez N., Zurita-Silva A., Campos R., Garrido-Salinas M.",
+      "titulo": "The influence of 140 Ruggeri rootstocks on leaf water relation traits of Cabernet Sauvignon and Syrah under hyper-arid conditions in northern Chile",
+      "revista": "VITIS – Journal of Grapevine Research",
+      "volumen": "64",
+      "doi": "10.5073/vitis.2025.64.05",
+      "lineas": [
+        "1"
+      ],
+      "cita_corta": "Villalobos-Soublett et al., 2025"
+    },
+    {
+      "anio": 2024,
+      "autores": "Piña I., Garrido-Salinas M., Seguel O., Opazo I., Faúndez-Urbina C., Verdugo-Vásquez N., Villalobos-Soublett E.",
+      "titulo": "Coordination between water relations strategy and carbon investment in leaf and stem across six fruit tree species",
+      "revista": "Functional Plant Biology",
+      "volumen": "51: FP24008",
+      "doi": "10.1071/FP24008",
+      "lineas": [
+        "1",
+        "2"
+      ],
+      "cita_corta": "Piña et al., 2024"
+    },
+    {
+      "anio": 2024,
+      "autores": "Opazo I., Pimentel P., Salvatierra A., Ortiz M., Toro G., Garrido-Salinas M.",
+      "titulo": "Water stress tolerance is coordinated with water use capacity and growth under water deficit across six fruit tree species",
+      "revista": "Irrigation Science",
+      "volumen": "",
+      "doi": "10.1007/s00271-024-00915-9",
+      "lineas": [
+        "1"
+      ],
+      "cita_corta": ""
+    },
+    {
+      "anio": 2024,
+      "autores": "Prat L., Robinson J., Muñoz C., Garrido-Salinas M.",
+      "titulo": "Assessing the effect of artificial shading and saccharose sprays on the yield and fruit quality of cranberry (<i>Vaccinium macrocarpon</i> Aiton)",
+      "revista": "The Journal of Horticultural Science and Biotechnology",
+      "volumen": "",
+      "doi": "10.1080/14620316.2024.2327373",
+      "lineas": [
+        "2"
+      ],
+      "cita_corta": "Prat et al., 2024"
+    },
+    {
+      "anio": 2024,
+      "autores": "Martínez-Herrera E., González-Vela P., Grez I., Vaswani S., Yáñez M., Espinoza S., Abarca B., Faúndez A., Quiroz I., Garrido M., Magni C.",
+      "titulo": "Short-term responses of growth and leaf physiology of the sclerophyllous <i>Cryptocarya alba</i> (Molina) seed sources to water restriction",
+      "revista": "Journal of Forest Research",
+      "volumen": "",
+      "doi": "10.1080/13416979.2024.2346009",
+      "lineas": [
+        "3"
+      ],
+      "cita_corta": "Martínez-Herrera et al., 2024"
+    },
+    {
+      "anio": 2024,
+      "autores": "Gutiérrez-Gamboa G., Villalobos-Soublett E., Garrido-Salinas M., Verdugo-Vásquez N.",
+      "titulo": "Monofilament shading nets improved water use efficiency on high-temperature days in grapevines subjected to hyperarid conditions",
+      "revista": "Horticulturae",
+      "volumen": "10(2): 176",
+      "doi": "10.3390/horticulturae10020176",
+      "lineas": [
+        "1"
+      ],
+      "cita_corta": "Gutiérrez-Gamboa et al., 2024"
+    },
+    {
+      "anio": 2022,
+      "autores": "Garrido M. I., Vergara S.",
+      "titulo": "Lack of tradeoff between leaf hydraulic efficiency and safety across six contrasting water-stress tolerant fruit tree species",
+      "revista": "Agronomy",
+      "volumen": "12: 2351",
+      "doi": "10.3390/agronomy12102351",
+      "lineas": [
+        "1"
+      ],
+      "cita_corta": "Garrido y Vergara, 2022"
+    },
+    {
+      "anio": 2022,
+      "autores": "Faúndez-Urbina C., Kremer C., Garrido M. et al.",
+      "titulo": "Testing the model efficiency of HYDRUS 2D/3D under desert conditions for water content and pore electrical conductivity: a case study in an olive orchard",
+      "revista": "Journal of Soil Science and Plant Nutrition",
+      "volumen": "22: 1859–1872",
+      "doi": "10.1007/s42729-022-00777-0",
+      "lineas": [
+        "eje"
+      ],
+      "cita_corta": "Faúndez-Urbina et al., 2022"
+    },
+    {
+      "anio": 2022,
+      "autores": "Zapata P., González M., Pacheco I., Jorquera C., Silva-Andrade C., Garrido M. I., Infante R., Salazar J. A.",
+      "titulo": "Transcriptomic analysis of sex-associated DEGs in female and male flowers of kiwifruit (<i>Actinidia deliciosa</i>)",
+      "revista": "Horticulturae",
+      "volumen": "8: 38",
+      "doi": "10.3390/horticulturae8010038",
+      "lineas": [
+        "otras"
+      ],
+      "cita_corta": ""
+    },
+    {
+      "anio": 2021,
+      "autores": "Zamorano D., Franck N., Pastenes C., Wallberg B., Garrido M., Silva H.",
+      "titulo": "Improved physiological performance in grapevine (<i>Vitis vinifera</i> L.) cv. Cabernet Sauvignon facing recurrent drought stress",
+      "revista": "Australian Journal of Grape and Wine Research",
+      "volumen": "27: 258–268",
+      "doi": "10.1111/ajgw.12482",
+      "lineas": [
+        "3"
+      ],
+      "cita_corta": "Zamorano et al., 2021"
+    },
+    {
+      "anio": 2021,
+      "autores": "Silva H., Valenzuela C., Garrido M. et al.",
+      "titulo": "Pressure–volume curve traits of chia (<i>Salvia hispanica</i> L.): an assessment of water-stress tolerance under field conditions",
+      "revista": "Irrigation Science",
+      "volumen": "39: 789–801",
+      "doi": "10.1007/s00271-021-00748-w",
+      "lineas": [
+        "1"
+      ],
+      "cita_corta": ""
+    },
+    {
+      "anio": 2020,
+      "autores": "Garrido M., Bown H., Ayamante J. et al.",
+      "titulo": "The adjustment of <i>Prosopis tamarugo</i> hydraulic architecture traits has a homeostatic effect over its performance under descent of phreatic level in the Atacama Desert",
+      "revista": "Trees",
+      "volumen": "34: 89–99",
+      "doi": "10.1007/s00468-019-01899-2",
+      "lineas": [
+        "1"
+      ],
+      "cita_corta": ""
+    },
+    {
+      "anio": 2019,
+      "autores": "Silva P., Garrido M., Shertzer G. et al.",
+      "titulo": "Amount of rain until third leaf explains differences in irrigated durum wheat yield between a conventional and no-tillage system in a long-term crop rotation in a Mediterranean environment",
+      "revista": "International Journal of Plant Production",
+      "volumen": "13: 339–346",
+      "doi": "10.1007/s42106-019-00059-3",
+      "lineas": [
+        "2"
+      ],
+      "cita_corta": ""
+    },
+    {
+      "anio": 2019,
+      "autores": "Argentel-Martínez L., Garatuza-Payán J., Yépez González E. A., Garrido-Salinas M., Acevedo-Hinojosa E.",
+      "titulo": "Some uses of stable isotope techniques in forest science",
+      "revista": "Revista Fitotecnia Mexicana",
+      "volumen": "42(1): 3–11",
+      "doi": "",
+      "lineas": [
+        "otras"
+      ],
+      "cita_corta": ""
+    },
+    {
+      "anio": 2018,
+      "autores": "Garrido M., Silva H., Franck N., Arenas J., Acevedo E.",
+      "titulo": "Evaluation of morpho-physiological traits adjustment of <i>Prosopis tamarugo</i> under long-term groundwater depletion in the hyper-arid Atacama Desert",
+      "revista": "Frontiers in Plant Science",
+      "volumen": "9: 453",
+      "doi": "10.3389/fpls.2018.00453",
+      "lineas": [
+        "1"
+      ],
+      "cita_corta": ""
+    },
+    {
+      "anio": 2018,
+      "autores": "Time A., Garrido M., Acevedo E.",
+      "titulo": "Water relations and growth response to drought stress of <i>Prosopis tamarugo</i> Phil.: a review",
+      "revista": "Journal of Soil Science and Plant Nutrition",
+      "volumen": "18(2): 329–343",
+      "doi": "10.4067/S0718-95162018005001103",
+      "lineas": [
+        "1"
+      ],
+      "cita_corta": ""
+    },
+    {
+      "anio": 2016,
+      "autores": "Silva H., Garrido M., Baginsky C., Valenzuela A., Morales L., Valenzuela C., Pavez S., Alister S.",
+      "titulo": "Effect of water availability on growth, water use efficiency and omega-3 (ALA) content in two phenotypes of chia (<i>Salvia hispanica</i> L.) established in the arid Mediterranean zone of Chile",
+      "revista": "Agricultural Water Management",
+      "volumen": "173: 67–75",
+      "doi": "10.1016/j.agwat.2016.04.028",
+      "lineas": [
+        "1"
+      ],
+      "cita_corta": ""
+    },
+    {
+      "anio": 2016,
+      "autores": "Baginsky C., Arenas J., Escobar H., Garrido M., Valero N., Tello D., Pizarro L., Valenzuela A., Morales L., Silva H.",
+      "titulo": "Growth and yield of chia (<i>Salvia hispanica</i> L.) in the Mediterranean and desert climates of Chile",
+      "revista": "Chilean Journal of Agricultural Research",
+      "volumen": "76(3): 255–264",
+      "doi": "10.4067/S0718-58392016000300001",
+      "lineas": [
+        "2"
+      ],
+      "cita_corta": ""
+    },
+    {
+      "anio": 2016,
+      "autores": "Garrido M., Silva P., Acevedo E.",
+      "titulo": "Water relations and foliar isotopic composition of <i>Prosopis tamarugo</i> Phil., an endemic tree of the Atacama Desert growing at three levels of water table depth",
+      "revista": "Frontiers in Plant Science",
+      "volumen": "7: 375",
+      "doi": "10.3389/fpls.2016.00375",
+      "lineas": [
+        "1"
+      ],
+      "cita_corta": ""
+    },
+    {
+      "anio": 2015,
+      "autores": "Calderón G., Garrido M., Acevedo E.",
+      "titulo": "<i>Prosopis tamarugo</i> Phil.: a native tree from the Atacama Desert — groundwater table depth thresholds for conservation",
+      "revista": "Revista Chilena de Historia Natural",
+      "volumen": "88: 1–8",
+      "doi": "10.1186/S40693-015-0048-0",
+      "lineas": [
+        "1"
+      ],
+      "cita_corta": ""
+    },
+    {
+      "anio": 2013,
+      "autores": "Garrido M., Román L., Silva P., Castellaro G., García de Cortázar V., Acevedo E.",
+      "titulo": "Characterization of genetic coefficients of durum wheat (<i>Triticum turgidum</i> L. ssp. <i>durum</i>) 'Llareta-INIA' and 'Corcolén-INIA'",
+      "revista": "Chilean Journal of Agricultural Research",
+      "volumen": "73(2): 91–98",
+      "doi": "10.4067/S0718-58392013000200002",
+      "lineas": [
+        "eje"
+      ],
+      "cita_corta": "Garrido et al., 2013"
+    }
+  ],
+  "libros": [
+    {
+      "anio": 2024,
+      "autores": "Silva Candia P., Garrido Salinas M., Cubillos Becerra D., Ayamante Montenegro J.",
+      "titulo": "Chimbarongo capital del mimbre: manual técnico de producción sostenible de sauce mimbre",
+      "editorial": "Universidad de Chile, Facultad de Ciencias Agronómicas",
+      "doi": "10.34720/kq86-5b06"
+    },
+    {
+      "anio": 2024,
+      "autores": "Baginsky Guerrero C., Silva Candia P., Garrido Salinas M.",
+      "titulo": "Amaranto: principios y experiencias para su cultivo",
+      "editorial": "Universidad de Chile, Facultad de Ciencias Agronómicas",
+      "doi": "10.34720/kze3-rn79"
+    },
+    {
+      "anio": 2015,
+      "autores": "Silva H., Silva C., Garrido M., Acevedo E.",
+      "titulo": "Manual de estudios y ejercicios relacionados con el contenido de agua en el suelo y su uso por los cultivos",
+      "editorial": "Universidad de Chile, Facultad de Ciencias Agronómicas · ISBN 978-956-19-0906-9",
+      "doi": ""
+    }
+  ],
+  "en_preparacion": [
+    {
+      "lineas": [
+        "2"
+      ],
+      "texto": "Differential sensitivity to the source–sink balance in grapevine (<i>Vitis vinifera</i>) and olive (<i>Olea europaea</i>): effects of shoot fruit load and girdling on gas exchange and reproductive growth <span class='who'>(Garrido-Salinas, Meza y Arancibia, manuscrito en preparación)</span>"
+    }
+  ]
+}
