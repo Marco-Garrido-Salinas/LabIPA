@@ -1,0 +1,29 @@
+{
+  "_nota": "Galería de Servicios y vinculación. Se genera desde Materiales web/02_Fotos_web/Vinculacion (cada foto con su .txt). origen es el nombre del archivo en la carpeta. Los textos de las demás fotos (Portada, Investigacion, Servicios_y_equipos) van en el alt de index.html y en/index.html.",
+  "vinculacion": [
+    {
+      "imagen": "assets/img/fotos/vinculacion_agrivoltaico.jpg",
+      "origen": "IMG_20250120_163743.jpg",
+      "pie": "Prototipo agrivoltaico en Río Hurtado",
+      "pie_en": "Agrivoltaic prototype in Río Hurtado",
+      "alt": "Visita al prototipo agrivoltaico, con paneles solares y plantas en macetas",
+      "alt_en": "Visit to the agrivoltaic prototype, with solar panels and potted plants"
+    },
+    {
+      "imagen": "assets/img/fotos/vinculacion_vinedo.jpg",
+      "origen": "f6135808.jpg",
+      "pie": "Actividad en terreno en un viñedo",
+      "pie_en": "Field activity in a vineyard",
+      "alt": "Estudiantes y profesionales recorren un viñedo en terreno",
+      "alt_en": "Students and professionals walking through a vineyard"
+    },
+    {
+      "imagen": "assets/img/fotos/vinculacion_bodega.jpg",
+      "origen": "f5920512.jpg",
+      "pie": "Visita a una bodega",
+      "pie_en": "Visit to a winery",
+      "alt": "Grupo escucha una explicación en la sala de barricas de una bodega",
+      "alt_en": "Group listening to an explanation in the barrel room of a winery"
+    }
+  ]
+}

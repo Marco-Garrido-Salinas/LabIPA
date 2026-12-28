@@ -3,39 +3,54 @@
   "programas": [
     {
       "nombre": "Doctorado en Biología y Ecología Aplicada (Dr. BEA)",
+      "nombre_en": "Doctorate in Biology and Applied Ecology (Dr. BEA)",
       "institucion": "Universidad de La Serena y Universidad Católica del Norte, con CEAZA e INIA Intihuasi",
+      "institucion_en": "Universidad de La Serena and Universidad Católica del Norte, with CEAZA and INIA Intihuasi",
       "participacion": "Miembro del claustro",
+      "participacion_en": "Core faculty member",
       "url": "https://www.dr-bea.cl",
       "logo_claro": "assets/img/logos/dr_bea_claro.png",
       "logo_oscuro": "assets/img/logos/dr_bea_oscuro.png",
-      "alt": "Logo del Doctorado en Biología y Ecología Aplicada"
+      "alt": "Logo del Doctorado en Biología y Ecología Aplicada",
+      "alt_en": "Logo of the Doctorate in Biology and Applied Ecology"
     },
     {
       "nombre": "Doctorado en Ciencias Biológicas mención Ecología de Zonas Áridas (Dr. EZA)",
+      "nombre_en": "Doctorate in Biological Sciences, Arid Zone Ecology (Dr. EZA)",
       "institucion": "Universidad de La Serena",
       "participacion": "Miembro del claustro",
+      "participacion_en": "Core faculty member",
       "url": "https://www.dr-eza.cl",
       "logo_claro": "assets/img/logos/dr_eza_claro.png",
       "logo_oscuro": "assets/img/logos/dr_eza_oscuro.png",
-      "alt": "Logo del Doctorado en Ecología de Zonas Áridas"
+      "alt": "Logo del Doctorado en Ecología de Zonas Áridas",
+      "alt_en": "Logo of the Doctorate in Arid Zone Ecology"
     },
     {
       "nombre": "Magíster en Ciencias Biológicas mención Ecología de Zonas Áridas",
+      "nombre_en": "Master's in Biological Sciences, Arid Zone Ecology",
       "institucion": "Universidad de La Serena, Departamento de Biología",
+      "institucion_en": "Universidad de La Serena, Department of Biology",
       "participacion": "Colaborador",
+      "participacion_en": "Collaborating faculty",
       "url": "https://vipuls.userena.cl/es/postgrado/programas/magister/ciencias-biologicas-mencion-ecologia-de-zonas-aridas/",
       "logo_claro": "assets/img/logos/uls_claro.png",
       "logo_oscuro": "assets/img/logos/uls_oscuro.png",
-      "alt": "Logo de la Universidad de La Serena"
+      "alt": "Logo de la Universidad de La Serena",
+      "alt_en": "Logo of Universidad de La Serena"
     },
     {
       "nombre": "Magíster en Manejo de Suelos y Aguas",
+      "nombre_en": "Master's in Soil and Water Management",
       "institucion": "Universidad de Chile, Facultad de Ciencias Agronómicas",
+      "institucion_en": "Universidad de Chile, Faculty of Agronomic Sciences",
       "participacion": "Colaborador",
+      "participacion_en": "Collaborating faculty",
       "url": "https://uchile.cl/postgrados/45981/manejo-de-suelos-y-aguas",
       "logo_claro": "assets/img/logos/uchile_claro.jpg",
       "logo_oscuro": "assets/img/logos/uchile_oscuro.png",
-      "alt": "Logo de la Universidad de Chile"
+      "alt": "Logo de la Universidad de Chile",
+      "alt_en": "Logo of Universidad de Chile"
     }
   ]
 }

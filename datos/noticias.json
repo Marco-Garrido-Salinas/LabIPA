@@ -5,29 +5,41 @@
       "id": "2026-12-congreso-agronomico",
       "fecha": "2026-12-02",
       "fecha_texto": "2 al 4 de diciembre de 2026",
+      "fecha_texto_en": "2–4 December 2026",
       "tipo": "Congreso",
+      "tipo_en": "Conference",
       "titulo": "Tres trabajos sobre priming lumínico en el 75° Congreso Agronómico de Chile",
+      "titulo_en": "Three studies on light priming at the 75th Chilean Agronomy Congress",
       "texto": "Rodrigo Viveros presentó el efecto del priming lumínico sobre la fisiología de especies hortofrutícolas y su posible rol protector ante el estrés hídrico. Francisco Oliva y Vicente Gómez presentaron pósteres sobre la respuesta de la lechuga (<i>Lactuca sativa</i>) y del mandarino 'W. Murcott' (<i>Citrus reticulata</i>) a espectros LED. Los tres trabajos son parte del proyecto ANID ACEH250025.",
+      "texto_en": "Rodrigo Viveros presented the effect of light priming on the physiology of horticultural and fruit species and its possible protective role against water stress. Francisco Oliva and Vicente Gómez presented posters on how lettuce (<i>Lactuca sativa</i>) and 'W. Murcott' mandarin (<i>Citrus reticulata</i>) respond to LED spectra. All three studies are part of ANID project ACEH250025.",
       "imagen": "assets/img/noticias/2026-12-congreso-agronomico.jpg",
       "alt": "Dos integrantes del laboratorio frente a la pantalla del 75° Congreso Agronómico de Chile",
+      "alt_en": "Two laboratory members in front of the screen of the 75th Chilean Agronomy Congress",
       "enlaces": []
     },
     {
       "id": "2026-10-uva-pais",
       "fecha": "2026-10-23",
       "fecha_texto": "Octubre de 2026",
+      "fecha_texto_en": "October 2026",
       "tipo": "Publicación",
+      "tipo_en": "Publication",
       "titulo": "Uva País frente a la sequía: no todas las procedencias responden igual",
+      "titulo_en": "País grapevine under drought: not all provenances respond alike",
       "texto": "Comparamos la regulación estomática de la vid País (<i>Vitis vinifera</i>) de Arica, Huasco y Limarí bajo déficit hídrico (Garrido-Salinas et al., 2026). El estudio, parte del proyecto DIDULS PI2553852, se difundió en la prensa regional y en el medio internacional Vinetur.",
+      "texto_en": "We compared stomatal regulation in País grapevine (<i>Vitis vinifera</i>) from Arica, Huasco and Limarí under water deficit (Garrido-Salinas et al., 2026). The study, part of DIDULS project PI2553852, was covered by the regional press and by the international outlet Vinetur.",
       "imagen": "assets/img/noticias/2026-10-uva-pais.jpg",
       "alt": "Plantas de vid en macetas en un ensayo de restricción hídrica",
+      "alt_en": "Potted grapevines in a water restriction trial",
       "enlaces": [
         {
           "texto": "Leer el artículo en Agriculture",
+          "texto_en": "Read the article in Agriculture",
           "url": "https://doi.org/10.3390/agriculture16121281"
         },
         {
           "texto": "Nota de prensa",
+          "texto_en": "Press release (in Spanish)",
           "url": "https://www.mediabanco.com/siglos-de-historia-frente-a-la-sequia-userena-busca-claves-de-adaptacion-en-la-uva-pais/"
         }
       ]
@@ -36,14 +48,20 @@
       "id": "2026-09-pasantia-boku",
       "fecha": "2026-09-21",
       "fecha_texto": "21 de septiembre al 5 de octubre de 2026",
+      "fecha_texto_en": "21 September – 5 October 2026",
       "tipo": "Pasantía",
+      "tipo_en": "Research stay",
       "titulo": "Pasantía de investigación en BOKU University, Viena (Austria)",
+      "titulo_en": "Research stay at BOKU University, Vienna (Austria)",
       "texto": "Marco Garrido-Salinas realizó una pasantía en BOKU University con apoyo del concurso de estadías y pasantías internacionales de la Oficina de Creación e Innovación de la Secretaría de Investigación de la Universidad de La Serena. Junto al profesor José Carlos Herrera conoció la plataforma de fenotipado DroughtSpotter y presentó nuestras líneas en Viena y en el campus de Tulln.",
+      "texto_en": "Marco Garrido-Salinas carried out a research stay at BOKU University, funded through the call for international stays of the Office of Creation and Innovation, Research Secretariat, Universidad de La Serena. Together with Professor José Carlos Herrera he got to know the DroughtSpotter phenotyping platform, and he presented our research lines in Vienna and at the Tulln campus.",
       "imagen": "assets/img/noticias/2026-09-pasantia-boku.jpg",
       "alt": "Charla en una sala de conferencias con una diapositiva sobre frutales y déficit hídrico",
+      "alt_en": "Talk in a conference room with a slide on fruit trees and water deficit",
       "enlaces": [
         {
           "texto": "Leer la nota de la Facultad de Ciencias",
+          "texto_en": "Read the Faculty of Science news story (in Spanish)",
           "url": "https://fciencias.userena.cl/academico-de-la-universidad-de-la-serena-fortalece-colaboracion-cientifica-internacional-tras-pasantia-en-austria/"
         }
       ]
@@ -52,9 +70,13 @@
       "id": "2026-01-anid-foto-bio-priming",
       "fecha": "2026-01-06",
       "fecha_texto": "Enero de 2026",
+      "fecha_texto_en": "January 2026",
       "tipo": "Proyecto",
+      "tipo_en": "Project",
       "titulo": "ANID adjudica el proyecto de foto-bio-priming para enfrentar la escasez hídrica",
+      "titulo_en": "ANID funds our photo-bio-priming project to address water scarcity",
       "texto": "El proyecto ACEH250025 del Fondo de Agricultura en Escasez Hídrica desarrollará protocolos de foto-bio-priming para mejorar la resistencia de especies hortofrutícolas a la escasez de agua (2026–2027).",
+      "texto_en": "Project ACEH250025, funded by the ANID Agriculture under Water Scarcity Fund, will develop photo-bio-priming protocols to improve the resistance of horticultural and fruit species to water scarcity (2026–2027).",
       "imagen": "",
       "alt": "",
       "enlaces": []

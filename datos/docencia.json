@@ -1,0 +1,32 @@
+{
+  "_nota": "Se genera desde Materiales web/03_Docencia_y_tesis/Asignaturas (un .txt por asignatura). Sin descripción, la tarjeta muestra solo el nombre.",
+  "asignaturas": [
+    {
+      "nombre": "Viticultura y Enología",
+      "nombre_en": "Viticulture and Enology",
+      "carrera": "Ingeniería Agronómica",
+      "carrera_en": "Agronomy degree",
+      "descripcion": "",
+      "descripcion_en": "",
+      "orden": 1
+    },
+    {
+      "nombre": "Producción de Frutales Caducos",
+      "nombre_en": "Deciduous Fruit Production",
+      "carrera": "Ingeniería Agronómica",
+      "carrera_en": "Agronomy degree",
+      "descripcion": "",
+      "descripcion_en": "",
+      "orden": 2
+    },
+    {
+      "nombre": "Procesos Agroalimentarios y Mecanización",
+      "nombre_en": "Agri-food Processes and Mechanisation",
+      "carrera": "Ingeniería Agronómica",
+      "carrera_en": "Agronomy degree",
+      "descripcion": "",
+      "descripcion_en": "",
+      "orden": 3
+    }
+  ]
+}

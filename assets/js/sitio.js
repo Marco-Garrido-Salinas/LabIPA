@@ -1,9 +1,31 @@
 /* Sitio del Laboratorio de Interacción Planta-Ambiente (IPA)
-   Los contenidos que cambian (equipo, noticias, publicaciones, proyectos, programas y enlaces de contacto)
-   están en la carpeta datos/. Este archivo los lee y arma las secciones. */
+   Los contenidos que cambian (equipo, noticias, publicaciones, proyectos, programas, enlaces de contacto,
+   docencia y fotos están en la carpeta datos/. Este archivo los lee y arma las secciones.
+   Lo usan las dos versiones del sitio: index.html (español) y en/index.html (inglés). En los datos, el texto en
+   inglés va en el mismo registro con el sufijo _en (por ejemplo, titulo y titulo_en); si falta, se muestra el español. */
 (function () {
   const $ = s => document.querySelector(s);
   const $$ = s => Array.from(document.querySelectorAll(s));
+
+  /* ---------- Idioma ---------- */
+  const EN = document.documentElement.lang === "en";
+  const RAIZ = EN ? "../" : "";
+  const t = (o, campo) => (EN && o[campo + "_en"]) || o[campo] || "";
+  const T = EN ? {
+    linea: "Line", eje: "Cross-cutting theme", otras: "Other", todos: "All", todas: "All",
+    sinArticulos: "No articles match this combination of filters.",
+    mostrando: (n, m) => `Showing ${n} of ${m} articles`,
+    retrato: "Portrait of", perfil: "Professional profile", hoy: "Now:", programa: "View programme",
+    grupos: { "Investigación": "Researchers and professional staff", "Estudiantes": "Students", "Practicantes": "Interns" },
+    sinAlumni: "Our alumni will appear here soon.", mapa: "The map is shown on the published site."
+  } : {
+    linea: "Línea", eje: "Eje transversal", otras: "Otras", todos: "Todos", todas: "Todas",
+    sinArticulos: "No hay artículos con esta combinación de filtros.",
+    mostrando: (n, m) => `Mostrando ${n} de ${m} artículos`,
+    retrato: "Retrato de", perfil: "Perfil profesional", hoy: "Hoy:", programa: "Ver programa",
+    grupos: { "Investigación": "Investigadores y profesionales", "Estudiantes": "Estudiantes y tesistas", "Practicantes": "Practicantes" },
+    sinAlumni: "Pronto publicaremos aquí a nuestros alumni.", mapa: "El mapa se ve en el sitio publicado."
+  };
 
   /* ---------- Navegación entre secciones ---------- */
   const PAGES = ["inicio", "investigacion", "equipo", "servicios", "tesis", "contacto", "publicaciones", "perfil"];
@@ -33,22 +55,23 @@
   const h0 = (location.hash || "").slice(1);
   go(h0 && (PAGES.includes(h0) || SUB[h0]) ? h0 : "inicio");
 
-  /* ---------- Idioma (por ahora solo el menú) ---------- */
-  function setLang(l) {
-    document.documentElement.lang = l;
-    $("#langEs").setAttribute("aria-pressed", l === "es"); $("#langEn").setAttribute("aria-pressed", l === "en");
-    $$("#nav a").forEach(a => a.textContent = a.dataset[l]);
-    $("#enBanner").hidden = (l !== "en");
-  }
-  $("#langEs").addEventListener("click", () => setLang("es"));
-  $("#langEn").addEventListener("click", () => setLang("en"));
+  /* El cambio de idioma mantiene la sección que se está mirando */
+  $$("a[data-idioma]").forEach(a => a.addEventListener("click", () => { a.href = a.href.split("#")[0] + location.hash; }));
+  $("#anio").textContent = Math.max(2026, new Date().getFullYear());
 
   /* ---------- Datos ---------- */
-  const LNAME = { "1": "Línea 1", "2": "Línea 2", "3": "Línea 3", "eje": "Eje transversal", "otras": "Otras" };
+  const LNAME = { "1": T.linea + " 1", "2": T.linea + " 2", "3": T.linea + " 3", "eje": T.eje, "otras": T.otras };
   const LCLS = { "1": "c1", "2": "c2", "3": "c3", "eje": "ce", "otras": "co" };
   const cargar = n => (window.__DATOS && window.__DATOS[n]) ? Promise.resolve(window.__DATOS[n])
-    : fetch("datos/" + n + ".json", { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(n); return r.json(); });
+    : fetch(RAIZ + "datos/" + n + ".json", { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(n); return r.json(); });
   const ext = ' target="_blank" rel="noopener"';
+  const img = src => /^(data|blob|https?):/.test(src) ? src : RAIZ + src;
+  /* "2027-01-14" → 14 de enero de 2027; "2026-12" → diciembre de 2026; otro texto queda igual */
+  function fecha(f) {
+    const m = /^(\d{4})-(\d{2})(?:-(\d{2}))?$/.exec(f || ""); if (!m) return f || "";
+    const d = new Date(+m[1], +m[2] - 1, +(m[3] || 1));
+    return d.toLocaleDateString(EN ? "en-GB" : "es-CL", m[3] ? { day: "numeric", month: "long", year: "numeric" } : { month: "long", year: "numeric" });
+  }
 
   function pubItem(p) {
     const tags = (p.lineas || []).map(k => `<span class="tag ${LCLS[k]}">${LNAME[k]}</span>`).join("");
@@ -65,21 +88,21 @@
     $$("ul.rel").forEach(ul => {
       const k = ul.dataset.rel === "e" ? "eje" : ul.dataset.rel;
       const items = A.filter(p => p.cita_corta && p.lineas.includes(k))
-        .map(p => `<li><a href="https://doi.org/${p.doi}"${ext}>${p.titulo}</a> <span class="who">(${p.cita_corta})</span></li>`);
-      (P.en_preparacion || []).filter(x => x.lineas.includes(k)).forEach(x => items.push(`<li>${x.texto}</li>`));
+        .map(p => `<li><a href="https://doi.org/${p.doi}"${ext}>${p.titulo}</a> <span class="who">(${EN ? p.cita_corta.replace(" y ", " and ") : p.cita_corta})</span></li>`);
+      (P.en_preparacion || []).filter(x => x.lineas.includes(k)).forEach(x => items.push(`<li>${t(x, "texto")}</li>`));
       ul.innerHTML = items.join("");
     });
     const anios = [...new Set(A.map(p => p.anio))].sort((a, b) => b - a);
     const recientes = anios.filter(a => a >= 2020);
-    const YEARS = [["todos", "Todos"], ...recientes.map(a => [String(a), String(a)]), ["old", "2013–2019"]];
-    const LINES = [["todas", "Todas", ""], ["1", "Línea 1", "c1"], ["2", "Línea 2", "c2"], ["3", "Línea 3", "c3"], ["eje", "Eje transversal", "ce"], ["otras", "Otras", "co"]];
+    const YEARS = [["todos", T.todos], ...recientes.map(a => [String(a), String(a)]), ["old", "2013–2019"]];
+    const LINES = [["todas", T.todas, ""]].concat(["1", "2", "3", "eje", "otras"].map(k => [k, LNAME[k], LCLS[k]]));
     let fy = "todos", fl = "todas";
-    $("#fAnio").insertAdjacentHTML("beforeend", YEARS.map(([v, t]) => `<button type="button" class="chip" data-v="${v}" aria-pressed="${v === fy}">${t}</button>`).join(""));
-    $("#fLinea").insertAdjacentHTML("beforeend", LINES.map(([v, t, c]) => `<button type="button" class="chip ${c}" data-v="${v}" aria-pressed="${v === fl}">${c ? '<span class="dot"></span>' : ""}${t}</button>`).join(""));
+    $("#fAnio").insertAdjacentHTML("beforeend", YEARS.map(([v, n]) => `<button type="button" class="chip" data-v="${v}" aria-pressed="${v === fy}">${n}</button>`).join(""));
+    $("#fLinea").insertAdjacentHTML("beforeend", LINES.map(([v, n, c]) => `<button type="button" class="chip ${c}" data-v="${v}" aria-pressed="${v === fl}">${c ? '<span class="dot"></span>' : ""}${n}</button>`).join(""));
     function render() {
       const list = A.filter(p => (fy === "todos" || (fy === "old" ? p.anio < 2020 : String(p.anio) === fy)) && (fl === "todas" || p.lineas.includes(fl)));
-      $("#pubsTodas").innerHTML = list.map(pubItem).join("") || `<li class="pub"><span></span><span class="muted">No hay artículos con esta combinación de filtros.</span></li>`;
-      $("#pubCount").textContent = `Mostrando ${list.length} de ${A.length} artículos`;
+      $("#pubsTodas").innerHTML = list.map(pubItem).join("") || `<li class="pub"><span></span><span class="muted">${T.sinArticulos}</span></li>`;
+      $("#pubCount").textContent = T.mostrando(list.length, A.length);
     }
     function bind(sel, set) {
       $(sel).addEventListener("click", e => {
@@ -91,44 +114,55 @@
   }
 
   function proyectos(P) {
-    $("#tProyectos").innerHTML = P.proyectos.map(p => `<tr><td><strong>${p.titulo}</strong></td><td>${p.fuente}</td><td>${p.rol}</td><td class="num">${p.periodo}</td><td><span class="tag ${LCLS[p.linea]}">${LNAME[p.linea]}</span></td></tr>`).join("");
-    $("#perfilProyectos").innerHTML = P.proyectos.map(p => `<li>${p.titulo} (${p.fuente}), ${p.rol.toLowerCase()}, ${p.periodo}.</li>`).join("");
+    $("#tProyectos").innerHTML = P.proyectos.map(p => `<tr><td><strong>${t(p, "titulo")}</strong></td><td>${t(p, "fuente")}</td><td>${t(p, "rol")}</td><td class="num">${p.periodo}</td><td><span class="tag ${LCLS[p.linea]}">${LNAME[p.linea]}</span></td></tr>`).join("");
+    $("#perfilProyectos").innerHTML = P.proyectos.map(p => `<li>${t(p, "titulo")} (${t(p, "fuente")}), ${t(p, "rol").toLowerCase()}, ${p.periodo}.</li>`).join("");
   }
 
   const ini = n => n.split(" ").filter(w => /^[A-ZÁÉÍÓÚÑ]/.test(w)).map(w => w[0]).slice(0, 2).join("");
   function tarjeta(m) {
-    const foto = m.foto ? `<div class="avatar foto"><img src="${m.foto}" alt="Retrato de ${m.nombre}" loading="lazy"></div>` : `<div class="avatar" aria-hidden="true">${ini(m.nombre)}</div>`;
-    const periodo = (m.inicio || m.termino) ? `<span class="inst">${[m.inicio, m.termino].filter(Boolean).join(" – ")}</span>` : "";
-    return `<div class="miembro">${foto}<h4>${m.nombre}</h4><span class="rol">${m.rol}</span>${m.institucion ? `<span class="inst">${m.institucion}</span>` : ""}${m.linea_de_trabajo ? `<span class="linea-trab">${m.linea_de_trabajo}</span>` : ""}${periodo}${m.ocupacion_actual ? `<span class="linea-trab muted">Hoy: ${m.ocupacion_actual}</span>` : ""}${m.enlace ? `<a class="enlace" href="${m.enlace}"${ext}>Perfil profesional →</a>` : ""}</div>`;
+    const foto = m.foto ? `<div class="avatar foto"><img src="${img(m.foto)}" alt="${T.retrato} ${m.nombre}" loading="lazy"></div>` : `<div class="avatar" aria-hidden="true">${ini(m.nombre)}</div>`;
+    const linea = t(m, "linea_de_trabajo"), hoy = t(m, "ocupacion_actual");
+    const periodo = (m.inicio || m.termino) ? `<span class="inst">${[m.inicio, m.termino].filter(Boolean).map(fecha).join(" – ")}</span>` : "";
+    return `<div class="miembro">${foto}<h4>${m.nombre}</h4><span class="rol">${t(m, "rol")}</span>${m.institucion ? `<span class="inst">${t(m, "institucion")}</span>` : ""}${linea ? `<span class="linea-trab">${linea}</span>` : ""}${periodo}${hoy ? `<span class="linea-trab muted">${T.hoy} ${hoy}</span>` : ""}${m.enlace ? `<a class="enlace" href="${m.enlace}"${ext}>${T.perfil} →</a>` : ""}</div>`;
+  }
+  /* Los practicantes entran y salen solos: se muestran entre "inicio" y "termino" (AAAA-MM-DD o AAAA-MM) */
+  function vigente(m) {
+    if (m.grupo !== "Practicantes") return true;
+    const d = new Date(), hoy = [d.getFullYear(), String(d.getMonth() + 1).padStart(2, "0"), String(d.getDate()).padStart(2, "0")].join("-");
+    return (!m.inicio || hoy.slice(0, m.inicio.length) >= m.inicio) && (!m.termino || hoy.slice(0, m.termino.length) <= m.termino);
   }
   function equipo(E) {
     const orden = (a, b) => (a.orden || 99) - (b.orden || 99);
-    $("#equipo").innerHTML = [["Investigación", "Investigadores y profesionales"], ["Estudiantes", "Estudiantes y tesistas"]]
-      .map(([g, t]) => {
-        const xs = E.integrantes.filter(m => m.grupo === g).sort(orden);
-        return xs.length ? `<div class="grupo-t">${t}</div><div class="equipo">${xs.map(tarjeta).join("")}</div>` : "";
-      }).join("");
-    $("#alumniLista").innerHTML = E.alumni.length ? `<div class="equipo">${E.alumni.sort(orden).map(tarjeta).join("")}</div>`
-      : `<p class="vacio">Pronto publicaremos aquí a nuestros alumni.</p>`;
+    $("#equipo").innerHTML = Object.entries(T.grupos).map(([g, titulo]) => {
+      const xs = E.integrantes.filter(m => m.grupo === g && vigente(m)).sort(orden);
+      return xs.length ? `<div class="grupo-t">${titulo}</div><div class="equipo">${xs.map(tarjeta).join("")}</div>` : "";
+    }).join("");
+    $("#alumniLista").innerHTML = E.alumni.length ? `<div class="equipo">${E.alumni.sort(orden).map(tarjeta).join("")}</div>` : `<p class="vacio">${T.sinAlumni}</p>`;
+  }
+
+  function docencia(D) {
+    $("#asignaturas").innerHTML = D.asignaturas.slice().sort((a, b) => a.orden - b.orden).map(a => `<div>${t(a, "nombre")}<small>${t(a, "carrera")}</small>${t(a, "descripcion") ? `<p>${t(a, "descripcion")}</p>` : ""}</div>`).join("");
+  }
+
+  function fotos(F) {
+    $("#galeria").innerHTML = F.vinculacion.map(f => `<figure><img src="${img(f.imagen)}" alt="${t(f, "alt")}" loading="lazy"><figcaption>${t(f, "pie")}</figcaption></figure>`).join("");
   }
 
   function noticias(N) {
     const xs = N.noticias.slice().sort((a, b) => b.fecha.localeCompare(a.fecha)).slice(0, 3);
-    $("#noticias").innerHTML = xs.map(n => `<article class="noticia">${n.imagen ? `<img src="${n.imagen}" alt="${n.alt || ""}" loading="lazy">` : ""}<span class="meta">${n.fecha_texto} · ${n.tipo}</span><h3>${n.titulo}</h3><p>${n.texto}</p>${(n.enlaces || []).map(l => `<a class="linkmore" href="${l.url}"${ext}>${l.texto} →</a>`).join("")}</article>`).join("");
+    $("#noticias").innerHTML = xs.map(n => `<article class="noticia">${n.imagen ? `<img src="${img(n.imagen)}" alt="${t(n, "alt")}" loading="lazy">` : ""}<span class="meta">${t(n, "fecha_texto")} · ${t(n, "tipo")}</span><h3>${t(n, "titulo")}</h3><p>${t(n, "texto")}</p>${(n.enlaces || []).map(l => `<a class="linkmore" href="${l.url}"${ext}>${t(l, "texto")} →</a>`).join("")}</article>`).join("");
   }
 
   function programas(P) {
-    $("#programas").innerHTML = P.programas.map(p => `<article class="prog"><div class="logo"><img class="logo-claro" src="${p.logo_claro}" alt="${p.alt}"><img class="logo-oscuro" src="${p.logo_oscuro}" alt="${p.alt}"></div><span class="rolp">${p.participacion}</span><h3>${p.nombre}</h3><span class="inst">${p.institucion}</span><a class="btn ghost" href="${p.url}"${ext}>Ver programa <span class="arr">→</span></a></article>`).join("");
+    $("#programas").innerHTML = P.programas.map(p => `<article class="prog"><div class="logo"><img class="logo-claro" src="${img(p.logo_claro)}" alt="${t(p, "alt")}"><img class="logo-oscuro" src="${img(p.logo_oscuro)}" alt="${t(p, "alt")}"></div><span class="rolp">${t(p, "participacion")}</span><h3>${t(p, "nombre")}</h3><span class="inst">${t(p, "institucion")}</span><a class="btn ghost" href="${p.url}"${ext}>${T.programa} <span class="arr">→</span></a></article>`).join("");
   }
 
+  /* data-forms="formulario | servicio | postular" en cada enlace */
   function contacto(C) {
-    $$('a[data-forms="servicio"]').forEach(a => a.href = C.servicio);
-    $$('a[data-forms="postular"]').forEach(a => a.href = C.postular);
-    $("#formsLink").href = C.formulario;
-    if (window.__VISTA_PREVIA) { $("#formsFrame").hidden = true; $("#formsAlt").innerHTML = `El formulario se ve insertado en el sitio publicado. <a href="${C.formulario}"${ext}>Abrir el formulario →</a>`; }
-    else $("#formsFrame").src = C.insertar;
+    $$("a[data-forms]").forEach(a => { a.href = C[a.dataset.forms]; });
+    if (window.__VISTA_PREVIA) $("#mapa").outerHTML = `<p class="vacio">${T.mapa}</p>`;
   }
 
-  const tareas = { publicaciones, proyectos, equipo, noticias, programas, contacto };
+  const tareas = { publicaciones, proyectos, equipo, docencia, fotos, noticias, programas, contacto };
   Object.entries(tareas).forEach(([n, f]) => cargar(n).then(f).catch(err => console.error("No se pudo cargar datos/" + n + ".json", err)));
 })();

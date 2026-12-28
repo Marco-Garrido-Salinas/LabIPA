@@ -1,12 +1,14 @@
 {
-  "_nota": "Se genera desde Materiales web/01_Integrantes (Activos y Alumni, una ficha.txt por persona). Solo personas con formulario y solo lo que autorizaron.",
+  "_nota": "Se genera desde Materiales web/01_Integrantes (Activos y Alumni, una ficha.txt por persona). Solo personas con formulario y solo lo que autorizaron. grupo: Investigación, Estudiantes o Practicantes. Los practicantes se muestran solo entre inicio y termino (AAAA-MM-DD). Los campos _en son la versión en inglés.",
   "integrantes": [
     {
       "nombre": "Rodrigo Viveros",
       "grupo": "Investigación",
       "rol": "Investigador postdoctoral",
+      "rol_en": "Postdoctoral researcher",
       "institucion": "Universidad de La Serena",
       "linea_de_trabajo": "Ecofisiología de plantas y fotosíntesis.",
+      "linea_de_trabajo_en": "Plant ecophysiology and photosynthesis.",
       "foto": "assets/img/equipo/Viveros_Rodrigo.jpg",
       "enlace": "https://cl.linkedin.com/in/r-viveros-ahumada",
       "orden": 1
@@ -15,8 +17,10 @@
       "nombre": "María José Peralta",
       "grupo": "Investigación",
       "rol": "Profesional investigadora",
+      "rol_en": "Research professional",
       "institucion": "Universidad de La Serena",
       "linea_de_trabajo": "Ecología de zonas áridas. Docente de la Universidad de La Serena.",
+      "linea_de_trabajo_en": "Arid zone ecology. Lecturer at Universidad de La Serena.",
       "foto": "assets/img/equipo/Peralta_MariaJose.jpg",
       "enlace": "",
       "orden": 2
@@ -25,8 +29,11 @@
       "nombre": "Nicolás Vergara Varas",
       "grupo": "Investigación",
       "rol": "Profesional de proyecto",
+      "rol_en": "Project professional",
       "institucion": "Universidad de La Serena · Proyecto ANID",
+      "institucion_en": "Universidad de La Serena · ANID project",
       "linea_de_trabajo": "Uso de herramientas biotecnológicas para el control fitosanitario en especies agrícolas.",
+      "linea_de_trabajo_en": "Biotechnological tools for pest and disease control in crop species.",
       "foto": "assets/img/equipo/Vergara_Nicolas.jpg",
       "enlace": "",
       "orden": 3
@@ -35,52 +42,80 @@
       "nombre": "Julián Aramburo",
       "grupo": "Estudiantes",
       "rol": "Estudiante pasante",
+      "rol_en": "Visiting student",
       "institucion": "Tecnológico de Monterrey, Campus Querétaro",
       "linea_de_trabajo": "Efecto del foto-priming con distintos espectros lumínicos en lechugas y mandarinos con déficit hídrico.",
+      "linea_de_trabajo_en": "Effect of light priming with different spectra on lettuce and mandarin under water deficit.",
       "foto": "assets/img/equipo/Aramburo_Julian.jpg",
       "enlace": "https://www.linkedin.com/in/gpejulianaramburogutierrez",
       "orden": 5
-    },
+    }
+  ],
+  "alumni": [
     {
       "nombre": "Vicente Gómez",
       "grupo": "Estudiantes",
       "rol": "Tesista de pregrado",
+      "rol_en": "Undergraduate thesis student",
       "institucion": "Ingeniería Agronómica, Universidad de La Serena",
+      "institucion_en": "Agronomy, Universidad de La Serena",
       "linea_de_trabajo": "Fotopriming y regulación hídrica.",
+      "linea_de_trabajo_en": "Light priming and water regulation.",
       "foto": "assets/img/equipo/Gomez_Vicente.jpg",
       "enlace": "https://www.linkedin.com/in/vicente-gomez-74740121b",
+      "inicio": "",
+      "termino": "",
+      "ocupacion_actual": "",
+      "ocupacion_actual_en": "",
       "orden": 6
     },
     {
       "nombre": "Hugo Acosta",
       "grupo": "Estudiantes",
       "rol": "Tesista de pregrado",
+      "rol_en": "Undergraduate thesis student",
       "institucion": "Universidad de La Serena",
       "linea_de_trabajo": "Fotopriming y estrés hídrico en lechugas cultivadas en maceta.",
+      "linea_de_trabajo_en": "Light priming and water stress in pot-grown lettuce.",
       "foto": "assets/img/equipo/Acosta_Hugo.jpg",
       "enlace": "",
+      "inicio": "",
+      "termino": "",
+      "ocupacion_actual": "",
+      "ocupacion_actual_en": "",
       "orden": 7
     },
     {
       "nombre": "Francisco Oliva",
       "grupo": "Estudiantes",
       "rol": "Tesista de pregrado",
+      "rol_en": "Undergraduate thesis student",
       "institucion": "Universidad de La Serena",
       "linea_de_trabajo": "Priming lumínico UV-A/B y azul en el crecimiento, la fisiología y la bioquímica de lechugas con déficit hídrico.",
+      "linea_de_trabajo_en": "UV-A/B and blue light priming: effects on the growth, physiology and biochemistry of lettuce under water deficit.",
       "foto": "assets/img/equipo/Oliva_Francisco.jpg",
       "enlace": "",
+      "inicio": "",
+      "termino": "",
+      "ocupacion_actual": "",
+      "ocupacion_actual_en": "",
       "orden": 8
     },
     {
       "nombre": "Pablo Carvajal",
       "grupo": "Estudiantes",
       "rol": "Tesista",
+      "rol_en": "Thesis student",
       "institucion": "Universidad de La Serena",
       "linea_de_trabajo": "Crecimiento de tres especies de <i>Aloe</i> bajo tres niveles de sombra en un sistema agrivoltaico en Río Hurtado.",
+      "linea_de_trabajo_en": "Growth of three <i>Aloe</i> species under three shade levels in an agrivoltaic system in Río Hurtado.",
       "foto": "assets/img/equipo/Carvajal_Pablo.jpg",
       "enlace": "https://www.linkedin.com/in/pablo-carvajal-rojas-b17b592a1",
+      "inicio": "",
+      "termino": "",
+      "ocupacion_actual": "",
+      "ocupacion_actual_en": "",
       "orden": 9
     }
-  ],
-  "alumni": []
+  ]
 }

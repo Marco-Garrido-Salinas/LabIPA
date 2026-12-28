@@ -7,7 +7,14 @@
 <meta name="description" content="Laboratorio de Interacción Planta-Ambiente (Laboratorio IPA), Departamento de Agronomía, Universidad de La Serena. Ecofisiología de cultivos para un ambiente más árido.">
 <meta property="og:title" content="Laboratorio de Interacción Planta-Ambiente">
 <meta property="og:description" content="Ecofisiología de cultivos para un ambiente más árido. Departamento de Agronomía, Universidad de La Serena.">
-<meta property="og:image" content="assets/img/fotos/portada.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://marco-garrido-salinas.github.io/LabIPA/">
+<meta property="og:locale" content="es_CL">
+<meta property="og:image" content="https://marco-garrido-salinas.github.io/LabIPA/assets/img/compartir.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://marco-garrido-salinas.github.io/LabIPA/">
+<link rel="alternate" hreflang="es" href="https://marco-garrido-salinas.github.io/LabIPA/">
+<link rel="alternate" hreflang="en" href="https://marco-garrido-salinas.github.io/LabIPA/en/">
 <link rel="icon" type="image/png" href="assets/img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,20 +30,19 @@
     </a>
     <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menú</button>
     <nav class="nav" id="nav" aria-label="Principal">
-      <a href="#inicio" data-go="inicio" data-es="Inicio" data-en="Home">Inicio</a>
-      <a href="#investigacion" data-go="investigacion" data-es="Investigación" data-en="Research">Investigación</a>
-      <a href="#equipo" data-go="equipo" data-es="Equipo" data-en="Team">Equipo</a>
-      <a href="#servicios" data-go="servicios" data-es="Servicios y vinculación" data-en="Services &amp; outreach">Servicios y vinculación</a>
-      <a href="#tesis" data-go="tesis" data-es="Oferta de tesis y trabajos" data-en="Theses &amp; positions">Oferta de tesis y trabajos</a>
-      <a href="#contacto" data-go="contacto" data-es="Contacto" data-en="Contact">Contacto</a>
+      <a href="#inicio" data-go="inicio">Inicio</a>
+      <a href="#investigacion" data-go="investigacion">Investigación</a>
+      <a href="#equipo" data-go="equipo">Equipo</a>
+      <a href="#servicios" data-go="servicios">Servicios y vinculación</a>
+      <a href="#tesis" data-go="tesis">Oferta de tesis y trabajos</a>
+      <a href="#contacto" data-go="contacto">Contacto</a>
     </nav>
     <div class="lang" role="group" aria-label="Idioma">
-      <button type="button" id="langEs" aria-pressed="true">ES</button>
-      <button type="button" id="langEn" aria-pressed="false">EN</button>
+      <a href="./" data-idioma hreflang="es" lang="es" aria-current="true">ES</a>
+      <a href="en/" data-idioma hreflang="en" lang="en">EN</a>
     </div>
   </div>
 </header>
-<div class="en-banner" id="enBanner" hidden><div class="wrap">English version in preparation. Menu labels are shown in English; page content is still in Spanish.</div></div>
 
 <!-- ============ 1. INICIO ============ -->
 <main id="p-inicio" class="page">
@@ -56,7 +62,7 @@
       </div>
     </div>
     <figure>
-      <img class="foto" src="assets/img/fotos/portada.jpg" alt="Viñedo en ladera junto a cactáceas en un valle árido de la Región de Coquimbo">
+      <img class="foto" src="assets/img/fotos/portada.jpg" alt="Huerto en ladera junto a cactáceas en un valle árido de la Región de Coquimbo">
       <figcaption>Foto: Laboratorio IPA</figcaption>
     </figure>
   </div>
@@ -132,7 +138,6 @@
         <h2>Lo último del laboratorio</h2>
       </div>
       <div class="noticias" id="noticias"></div>
-    </div>
     </div>
   </section>
 </main>
@@ -319,11 +324,7 @@
         <h2>Asignaturas a cargo</h2>
         <p class="muted">Carrera de Ingeniería Agronómica, Universidad de La Serena.</p>
       </div>
-      <div class="asig">
-        <div>Viticultura y Enología<small>Ingeniería Agronómica</small></div>
-        <div>Producción de Frutales Caducos<small>Ingeniería Agronómica</small></div>
-        <div>Procesos Agroalimentarios y Mecanización<small>Ingeniería Agronómica</small></div>
-      </div>
+      <div class="asig" id="asignaturas"></div>
     </div>
   </section>
 </main>
@@ -405,11 +406,7 @@
           <span class="pub-t">Comunidad científica internacional</span>
         </article>
       </div>
-      <div class="galeria">
-        <figure><img src="assets/img/fotos/vinculacion_agrivoltaico.jpg" alt="Visita al prototipo agrivoltaico con paneles solares y plantas de aloe en macetas"><figcaption>Prototipo agrivoltaico en Río Hurtado</figcaption></figure>
-        <figure><img src="assets/img/fotos/vinculacion_vinedo.jpg" alt="Estudiantes y profesionales recorren un viñedo en terreno"><figcaption>Actividad en terreno en un viñedo</figcaption></figure>
-        <figure><img src="assets/img/fotos/vinculacion_bodega.jpg" alt="Grupo escucha una explicación en la sala de barricas de una bodega"><figcaption>Visita a una bodega</figcaption></figure>
-      </div>
+      <div class="galeria" id="galeria"></div>
     </div>
   </section>
 </main>
@@ -468,19 +465,24 @@
   </div>
   <section class="band" style="padding-top:28px">
     <div class="wrap contacto">
-      <div class="forms-embed">
-        <iframe id="formsFrame" title="Formulario de contacto del Laboratorio de Interacción Planta-Ambiente" loading="lazy"></iframe>
-        <p class="ui muted" id="formsAlt">¿No se ve el formulario? <a id="formsLink" href="#" target="_blank" rel="noopener">Ábrelo en una pestaña nueva →</a></p>
-      </div>
       <div>
+        <div class="escribe">
+          <h2>Formulario de contacto</h2>
+          <p>Se abre en una pestaña nueva, en Microsoft Forms.</p>
+          <div class="btns"><a class="btn" href="#contacto" data-forms="formulario" target="_blank" rel="noopener">Abrir formulario <span class="arr">→</span></a></div>
+          <ul>
+            <li><a href="#contacto" data-forms="servicio" target="_blank" rel="noopener">Solicitar un servicio</a></li>
+            <li><a href="#contacto" data-forms="postular" target="_blank" rel="noopener">Postular a tesis, pasantía o trabajo</a></li>
+          </ul>
+        </div>
         <div class="dato"><span class="k">Dirección</span><span class="v" style="user-select:text">Campus Limarí, Universidad de La Serena<br>Av. La Paz 1108, Ovalle<br>Región de Coquimbo, Chile</span></div>
         <div class="dato"><span class="k">Teléfono de oficina</span><span class="v">+56 51 2554902</span></div>
         <div class="dato"><span class="k">Adscripción</span><span class="v" style="user-select:text;font-weight:500;font-size:.98rem">Departamento de Agronomía, Facultad de Ciencias</span></div>
-        <div class="mapa">
-          <div><div class="pin"></div><p>Campus Limarí<br><span class="muted">Av. La Paz 1108, Ovalle</span></p>
-          <p style="margin-top:10px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+La+Paz+1108,+Ovalle,+Chile" target="_blank" rel="noopener">Abrir en el mapa →</a></p></div>
-        </div>
       </div>
+      <figure class="mapa">
+        <iframe id="mapa" title="Mapa del Campus Limarí en Ovalle" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-71.2008,-30.5878,-71.1870,-30.5800&amp;layer=mapnik&amp;marker=-30.58389,-71.19389"></iframe>
+        <figcaption><span>Campus Limarí, Av. La Paz 1108, Ovalle</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Universidad+de+La+Serena,+Av.+La+Paz+1108,+Ovalle,+Chile" target="_blank" rel="noopener">Cómo llegar →</a></figcaption>
+      </figure>
     </div>
   </section>
 </main>
@@ -592,13 +594,12 @@
         <div class="logos">
           <img class="logo-claro" src="assets/img/logos/redlev_claro.png" alt="REDLEV, Red Latinoamericana de Ecofisiología Vegetal">
           <img class="logo-oscuro" src="assets/img/logos/redlev_oscuro.png" alt="REDLEV, Red Latinoamericana de Ecofisiología Vegetal">
-          <span class="hueco">Espacio para nuevas instituciones asociadas</span>
         </div>
       </div>
     </div>
   </div>
   <div class="wrap foot-bottom">
-    <span>© 2026 Laboratorio de Interacción Planta-Ambiente · Universidad de La Serena</span>
+    <span>© <span id="anio">2026</span> Laboratorio de Interacción Planta-Ambiente · Universidad de La Serena</span>
     <span>Fotografías: Laboratorio IPA</span>
   </div>
 </footer>
