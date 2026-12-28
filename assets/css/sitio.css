@@ -61,8 +61,8 @@ em,i{font-style:italic}
 .nav a:hover{background:var(--surface)}
 .nav a[aria-current="page"]{color:var(--hoja);background:var(--surface-2)}
 .lang{display:flex;border:1px solid var(--rule);border-radius:999px;padding:2px;flex:none}
-.lang button{font-family:var(--f-ui);font-weight:700;font-size:.78rem;letter-spacing:.06em;border:0;background:transparent;color:var(--ink-soft);padding:5px 10px;border-radius:999px;cursor:pointer}
-.lang button[aria-pressed="true"]{background:var(--hoja);color:var(--on-accent)}
+.lang a{text-decoration:none;font-family:var(--f-ui);font-weight:700;font-size:.78rem;letter-spacing:.06em;border:0;background:transparent;color:var(--ink-soft);padding:5px 10px;border-radius:999px;cursor:pointer}
+.lang a[aria-current="true"]{background:var(--hoja);color:var(--on-accent)}
 .menu-btn{display:none;margin-left:auto;font-family:var(--f-ui);font-weight:700;font-size:.9rem;border:1px solid var(--rule);background:var(--bg);color:var(--noche);border-radius:8px;padding:8px 12px;cursor:pointer}
 @media (max-width:1040px){
   .menu-btn{display:block}
@@ -71,7 +71,6 @@ em,i{font-style:italic}
   .nav a{padding:12px 10px;font-size:1rem}
   .brand img{height:44px}
 }
-.en-banner{background:var(--surface-2);font-family:var(--f-ui);font-size:.92rem;padding-block:10px;color:var(--ink)}
 
 /* Botones */
 .btns{display:flex;flex-wrap:wrap;gap:12px}
@@ -218,6 +217,7 @@ td.num{font-family:var(--f-ui);font-variant-numeric:tabular-nums;white-space:now
 .asig{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 @media (max-width:760px){.asig{grid-template-columns:1fr}}
 .asig div{padding:18px;border-radius:var(--radius);background:var(--bg);border:1px solid var(--rule);font-family:var(--f-ui);font-weight:700;color:var(--hoja)}
+.asig p{font-family:var(--f-body);font-weight:400;font-size:.95rem;color:var(--ink);margin-top:10px}
 .asig small{display:block;font-weight:500;color:var(--ink-soft);margin-top:4px}
 .retrato.foto{padding:0;border:0;overflow:hidden;background:var(--surface-2)}
 .retrato.foto img{width:100%;height:100%;object-fit:cover;display:block}
@@ -270,20 +270,18 @@ td.num{font-family:var(--f-ui);font-variant-numeric:tabular-nums;white-space:now
 .temas .tline{font-family:var(--f-ui);font-size:.8rem;margin-top:6px}
 
 /* Contacto */
-.contacto{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:36px;align-items:start}
+.contacto{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:36px;align-items:start}
 @media (max-width:860px){.contacto{grid-template-columns:1fr}}
-.forms{border:1.5px dashed var(--terra);border-radius:var(--radius);padding:22px;display:grid;gap:14px;background:var(--surface)}
-.forms .paso{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;font-family:var(--f-ui);font-size:.92rem}
-.forms .paso span{width:24px;height:24px;border-radius:50%;background:var(--hoja);color:var(--on-accent);display:grid;place-items:center;font-weight:700;font-size:.8rem}
+.escribe{display:grid;gap:12px;padding-bottom:22px;border-bottom:1px solid var(--rule)}
+.escribe h2{font-size:1.35rem}
+.escribe ul{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:8px;font-family:var(--f-ui);font-size:.95rem;font-weight:600}
 .dato{display:grid;gap:2px;padding:14px 0;border-bottom:1px solid var(--rule)}
 .dato .k{font-family:var(--f-ui);font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
 .dato .v{font-family:var(--f-ui);font-size:1.05rem;font-weight:600;user-select:all}
-.mapa{margin-top:18px;aspect-ratio:16/10;border-radius:var(--radius);background:
-  repeating-linear-gradient(115deg,transparent 0 22px,color-mix(in srgb,var(--rule) 70%,transparent) 22px 23px),
-  repeating-linear-gradient(25deg,transparent 0 30px,color-mix(in srgb,var(--rule) 70%,transparent) 30px 31px),var(--surface);
-  display:grid;place-items:center;text-align:center;padding:16px;border:1px solid var(--rule);position:relative;max-width:100%}
-.mapa .pin{width:22px;height:22px;border-radius:50% 50% 50% 0;background:var(--terra);transform:rotate(-45deg);margin:0 auto 10px}
-.mapa p{font-family:var(--f-ui);font-size:.9rem}
+.mapa{margin:0;display:grid;gap:10px}
+.mapa iframe{display:block;width:100%;height:440px;border:1px solid var(--rule);border-radius:var(--radius);background:var(--surface)}
+@media (max-width:600px){.mapa iframe{height:320px}}
+.mapa figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;font-family:var(--f-ui);font-size:.92rem}
 
 /* Perfil */
 .perfil{display:grid;grid-template-columns:240px minmax(0,1fr);gap:40px;align-items:start}
@@ -311,10 +309,4 @@ td.num{font-family:var(--f-ui);font-variant-numeric:tabular-nums;white-space:now
 .logos{display:flex;flex-wrap:wrap;align-items:center;gap:20px 40px;padding:14px 0 6px;min-height:84px;border-top:1px solid var(--rule)}
 .logos img{height:52px;width:auto;max-width:100%}
 .logos img.dep{height:64px}
-.logos .hueco{font-family:var(--f-ui);font-size:.8rem;color:var(--ink-soft);border:1px dashed var(--rule);border-radius:var(--radius);padding:10px 14px}
 .foot-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-block:18px 28px;font-family:var(--f-ui);font-size:.82rem;color:var(--ink-soft)}
-
-/* Contacto: formulario de Microsoft Forms insertado */
-.forms-embed{display:grid;gap:10px}
-.forms-embed iframe{width:100%;height:900px;border:1px solid var(--rule);border-radius:var(--radius);background:#fff}
-@media (max-width:600px){.forms-embed iframe{height:1100px}}

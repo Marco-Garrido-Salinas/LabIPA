@@ -3,36 +3,49 @@
   "proyectos": [
     {
       "titulo": "Protocolos de foto-bio-priming para mejorar la resistencia de especies hortofrutícolas a la escasez hídrica",
+      "titulo_en": "Photo-bio-priming protocols to improve the resistance of horticultural and fruit species to water scarcity",
       "fuente": "ANID, Fondo de Agricultura en Escasez Hídrica (ACEH250025)",
+      "fuente_en": "ANID, Agriculture under Water Scarcity Fund (ACEH250025)",
       "rol": "Director alterno",
+      "rol_en": "Deputy director",
       "periodo": "2026–2027",
       "linea": "3"
     },
     {
       "titulo": "Metodología de Productividad de Agua en Fruticultura",
-      "fuente": "FRDP Coquimbo (BIP 40075881-0-0)",
+      "titulo_en": "Water Productivity Methodology for Fruit Growing",
+      "fuente": "FRPD Coquimbo (BIP 40075881-0-0)",
+      "fuente_en": "FRPD Coquimbo (BIP 40075881-0-0)",
       "rol": "Director",
+      "rol_en": "Director",
       "periodo": "2026–2028",
       "linea": "eje"
     },
     {
       "titulo": "Variabilidad intra-cultivar de la respuesta a la sequía de vid País de diversas procedencias",
+      "titulo_en": "Intra-cultivar variability in the drought response of País grapevine from different provenances",
       "fuente": "DIDULS (PI2553852)",
       "rol": "Investigador principal",
+      "rol_en": "Principal investigator",
       "periodo": "2025–2027",
       "linea": "3"
     },
     {
       "titulo": "AGRI-Phenocams: fenología de sistemas agrícolas con cámaras",
+      "titulo_en": "AGRI-Phenocams: phenology of agricultural systems with cameras",
       "fuente": "Fondos internos, Facultad de Ciencias ULS",
+      "fuente_en": "Internal funds, Faculty of Science, ULS",
       "rol": "Investigador principal",
+      "rol_en": "Principal investigator",
       "periodo": "2025–2026",
       "linea": "eje"
     },
     {
       "titulo": "Sistema agrivoltaico para enfrentar la sequía en Río Hurtado",
+      "titulo_en": "Agrivoltaic system to face drought in Río Hurtado",
       "fuente": "IEEE Smart Village",
       "rol": "Coinvestigador",
+      "rol_en": "Co-investigator",
       "periodo": "2024–2026",
       "linea": "1"
     }
